@@ -1,0 +1,8 @@
+{
+  "server_url": "ws://172.19.0.1:8765",
+  "scan_interval": 3,
+  "auto_discover": true,
+  "remember_password": true,
+  "user_name": "tian",
+  "password": "MTIzNDU2"
+}

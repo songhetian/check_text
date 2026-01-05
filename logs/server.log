@@ -1,0 +1,1846 @@
+2026-01-04 13:28:10 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 13:28:10 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 13:31:02 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 13:31:03 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:11:55 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:11:55,350 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:11:55 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:11:55,351 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:11:55,351 - shared.database_manager - WARNING - MySQL库不可用，回退到SQLite
+2026-01-04 16:11:55,389 - shared.database_manager - INFO - 数据库初始化完成 (类型: sqlite)
+2026-01-04 16:11:55,393 - shared.database_manager - INFO - 配置已保存: main_config
+2026-01-04 16:11:55,393 - shared.database_config_manager - INFO - 已初始化默认配置到数据库
+2026-01-04 16:11:55,399 - shared.database_manager - INFO - 监控文字已添加: 错误
+2026-01-04 16:11:55,404 - shared.database_manager - INFO - 监控文字已添加: 异常
+2026-01-04 16:11:55,407 - shared.database_manager - INFO - 监控文字已添加: 警告
+2026-01-04 16:11:55,408 - shared.database_config_manager - INFO - 已初始化默认监控文字
+2026-01-04 16:11:55,408 - shared.database_config_manager - INFO - 从数据库加载配置成功: main_config
+2026-01-04 16:11:55 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 16:11:55,409 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 16:11:55,410 - shared.database_config_manager - INFO - 从数据库加载配置成功: main_config
+2026-01-04 16:12:29 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:12:29,758 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:12:29 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:12:29,758 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:12:29,759 - shared.database_manager - WARNING - MySQL库不可用，回退到SQLite
+2026-01-04 16:12:29,759 - shared.database_manager - INFO - 数据库初始化完成 (类型: sqlite)
+2026-01-04 16:12:29,762 - shared.database_config_manager - INFO - 从数据库加载配置成功: main_config
+2026-01-04 16:12:29 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 16:12:29,763 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 16:12:29,764 - shared.database_config_manager - INFO - 从数据库加载配置成功: main_config
+2026-01-04 16:12:33 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-04 16:12:33,894 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-04 16:12:33,904 - websockets.server - INFO - server listening on 0.0.0.0:8765
+2026-01-04 16:12:33 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-04 16:12:33,904 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-04 16:12:33 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-04 16:12:33,905 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-04 16:12:33 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-04 16:12:33,905 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-04 16:12:33 - server - INFO - 服务器启动完成
+2026-01-04 16:12:33,906 - server - INFO - 服务器启动完成
+2026-01-04 16:12:47 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:12:47 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:12:48 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:14:18 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:14:18 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:14:19 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:14:58 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:14:58 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:14:58 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:16:38 - server - INFO - 日志系统初始化完成，日志文件: logs\server.log
+2026-01-04 16:16:38 - server - INFO - 已加载数据库配置: mysql @ 192.168.2.3
+2026-01-04 16:16:38 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 36%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 36%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 100%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 100%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 58%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 58%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 55%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 55%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 9%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 64%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 64%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 84%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 80%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 61%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 95%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 47%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 43%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 83%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 11%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 92%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 73%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 89%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 65%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 86%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 83%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 100%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 34%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 2%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 13%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 57%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 49%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 94%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 24%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 33%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 15%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 80%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 2%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 100%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 64%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 67%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 93%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 90%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 41%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 37%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 54%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 51%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 48%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 7%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 57%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 73%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 16%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 30%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 70%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 39%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 41%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 83%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 99%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 7%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 100%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 88%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 45%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 11%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 83%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 72%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 97%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 20%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 86%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 82%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 72%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 12%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 54%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 48%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 86%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 65%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 82%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 95%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 48%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 78%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 2%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 55%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 6%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 72%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 97%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 44%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 1%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 74%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 51%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 25%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 62%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 85%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 72%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 84%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 49%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 81%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 84%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 8%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 66%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音量设置为: 57%
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 1秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 2秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 2秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 3秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 3秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 22秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 2秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 1秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 通知间隔设置为: 1秒
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:53 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 17%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 11秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 7%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 26秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 44秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 45%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 59秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 53%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 53%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 53秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 53%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 53秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 18%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 60秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 18%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 60秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 18%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 60秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 18%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 18秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 30秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 96秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 15%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 55秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 15%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 15秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 15%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 15秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 14%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 28秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 28秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 28秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 28秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 28秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 51秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 51秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: True%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 58秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 58秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 58秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 71秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 25秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 25秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 38秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 43%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 71%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 71秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 74%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 25秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 25秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 25%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 25秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 63秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 60%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 18秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 100秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 29%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 29%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 29%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 21%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 53秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 53%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 53秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 28%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: False%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 56%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 50秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 56%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 56%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 56秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 56%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音量设置为: 0%
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: False秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: True秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 通知间隔设置为: 0秒
+2026-01-04 16:18:54 - server.audio_notifier - INFO - 音频通知已禁用
+2026-01-04 17:26:05 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:27:06 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:27:07 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 17:28:18 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:28:18 - server.audio_notifier - INFO - 音频系统: windows
+2026-01-04 17:29:43 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:29:44 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:31:14 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:31:14 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:32:51 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:32:51 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:34:03 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:34:03 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:34:03 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:34:03 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:34:03 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:35:40 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:35:40 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:35:40 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:35:40 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:35:40 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:35:40 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:35:40 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:36:27 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:36:27 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:36:27 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:36:27 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:36:27 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:36:27 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:36:27 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:37:00 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:37:00 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:37:01 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:37:01 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:37:01 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:37:01 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:37:01 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:38:16 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:38:16 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:38:17 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:38:17 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:38:17 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:38:17 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:38:17 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:38:17 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:38:17 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:38:17 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:38:17 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:39:22 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:39:22 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:39:22 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:39:22 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:39:22 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:39:22 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:39:22 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:39:22 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:39:22 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:39:22 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:39:22 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:42:26 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-04 17:42:26 - server.gui - INFO - LoginDialog 已关闭，返回 success=False
+2026-01-04 17:42:26 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-04 17:44:01 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:44:01 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:44:01 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:44:01 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:44:01 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:44:01 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:44:01 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:44:01 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:44:01 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:44:01 - server.gui - ERROR - 创建登录控件失败: 'small'
+2026-01-04 17:44:01 - server.gui - ERROR - 初始化登录对话框失败: 'small'
+2026-01-04 17:44:01 - server.gui - ERROR - 显示登录对话框异常: 'small'
+2026-01-04 17:44:01 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-04 17:45:09 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:45:09 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:45:09 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:45:09 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:45:09 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:45:09 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:45:09 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:45:09 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:45:09 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:45:09 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:45:09 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:46:35 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-04 17:46:35 - server.gui - INFO - LoginDialog 已关闭，返回 success=False
+2026-01-04 17:46:35 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-04 17:46:38 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:46:38 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:46:38 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:46:38 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:46:38 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:46:38 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:46:39 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:46:39 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:46:39 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:46:39 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:46:39 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:46:42 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-04 17:46:42 - server.gui - INFO - 登录成功，进入主界面
+2026-01-04 17:46:55 - server.audio_notifier - INFO - 测试音频播放: default
+2026-01-04 17:51:05 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:51:05 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:51:05 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:51:05 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:51:05 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:51:05 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:51:05 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:51:05 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:51:05 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:51:05 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:51:05 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:51:16 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-04 17:51:16 - server.gui - INFO - 登录成功，进入主界面
+2026-01-04 17:51:21 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-04 17:51:21 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-04 17:51:21 - server.websocket_server - INFO - 本机IP地址: 172.19.0.1
+2026-01-04 17:51:21 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-04 17:51:21 - server - INFO - 服务器启动完成
+2026-01-04 17:51:25 - server - INFO - 正在停止服务器...
+2026-01-04 17:51:25 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-04 17:51:25 - server - INFO - 服务器已停止
+2026-01-04 17:51:39 - server - ERROR - 添加监控文字失败: no running event loop
+2026-01-04 17:51:50 - server - ERROR - 添加监控文字失败: no running event loop
+2026-01-04 17:54:11 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-04 17:54:24 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-04 17:54:24 - server - INFO - 正在初始化音频通知器...
+2026-01-04 17:54:24 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-04 17:54:24 - server - INFO - 正在初始化监控服务器...
+2026-01-04 17:54:24 - server - INFO - ServerApplication 初始化完成
+2026-01-04 17:54:24 - server.gui - INFO - 创建 GUI 界面...
+2026-01-04 17:54:24 - server.gui - INFO - 等待用户登录...
+2026-01-04 17:54:24 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-04 17:54:25 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-04 17:54:25 - server.gui - INFO - 登录对话框准备就绪
+2026-01-04 17:54:25 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-04 17:54:34 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-04 17:54:34 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 08:49:39 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 08:49:39 - server - INFO - 正在初始化音频通知器...
+2026-01-05 08:49:39 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 08:49:39 - server - INFO - 正在初始化监控服务器...
+2026-01-05 08:49:39 - server - INFO - ServerApplication 初始化完成
+2026-01-05 08:49:39 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 08:49:40 - server.gui - INFO - 等待用户登录...
+2026-01-05 08:49:40 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 08:49:40 - server.gui - ERROR - 初始化登录对话框失败: 'DatabaseConfigManager' object has no attribute 'load_user_config'
+2026-01-05 08:49:40 - server.gui - ERROR - 显示登录对话框异常: 'DatabaseConfigManager' object has no attribute 'load_user_config'
+2026-01-05 08:49:40 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 08:50:56 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 08:50:56 - server - INFO - 正在初始化音频通知器...
+2026-01-05 08:50:56 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 08:50:56 - server - INFO - 正在初始化监控服务器...
+2026-01-05 08:50:56 - server - INFO - ServerApplication 初始化完成
+2026-01-05 08:50:56 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 08:50:56 - server.gui - INFO - 等待用户登录...
+2026-01-05 08:50:56 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 08:50:56 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 08:50:56 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 08:50:56 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 08:51:08 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 08:51:08 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 08:51:15 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 08:51:15 - server - INFO - 正在初始化音频通知器...
+2026-01-05 08:51:15 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 08:51:15 - server - INFO - 正在初始化监控服务器...
+2026-01-05 08:51:15 - server - INFO - ServerApplication 初始化完成
+2026-01-05 08:51:15 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 08:51:15 - server.gui - INFO - 等待用户登录...
+2026-01-05 08:51:15 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 08:51:15 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 08:51:15 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 08:51:15 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 08:51:20 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 08:51:20 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 08:58:48 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 08:58:49 - server - INFO - 正在初始化音频通知器...
+2026-01-05 08:58:49 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 08:58:49 - server - INFO - 正在初始化监控服务器...
+2026-01-05 08:58:49 - server - INFO - ServerApplication 初始化完成
+2026-01-05 08:58:49 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 08:58:49 - server.gui - INFO - 等待用户登录...
+2026-01-05 08:58:49 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 08:58:49 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 08:58:50 - server.gui - ERROR - 创建登录控件失败: 'text'
+2026-01-05 08:58:50 - server.gui - ERROR - Traceback (most recent call last):
+  File "D:\code\python\tools\jiankong01\server\server_gui.py", line 1567, in create_widgets
+    main_canvas.create_text(200, 120, text="管理系统登录", font=fonts["title"], fill=colors["text"])
+                                                                                     ~~~~~~^^^^^^^^
+KeyError: 'text'
+
+2026-01-05 08:58:50 - server.gui - ERROR - 初始化登录对话框失败: 'text'
+2026-01-05 08:58:50 - server.gui - ERROR - 显示登录对话框异常: 'text'
+2026-01-05 08:58:50 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 09:01:46 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:01:46 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:01:46 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:01:46 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:01:46 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:01:46 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:01:47 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:01:47 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:01:47 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:01:47 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:01:47 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:09:15 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 09:09:15 - server.gui - INFO - LoginDialog 已关闭，返回 success=False
+2026-01-05 09:09:15 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 09:14:21 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:14:21 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:14:22 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:14:22 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:14:22 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:14:22 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:14:22 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:14:22 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:14:22 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:14:23 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:14:23 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:14:26 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 09:14:26 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 09:18:42 - server - INFO - 添加监控文字: 123 (exact)
+2026-01-05 09:18:42 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-05 09:18:42 - server.audio_notifier - INFO - 音频通知已启用
+2026-01-05 09:18:42 - server.audio_notifier - INFO - 音量设置为: 50%
+2026-01-05 09:18:42 - server.audio_notifier - INFO - 通知间隔设置为: 5秒
+2026-01-05 09:18:42 - server - INFO - 配置更新成功
+2026-01-05 09:19:36 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:19:36 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:19:37 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:19:37 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:19:37 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:19:37 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:19:37 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:19:37 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:19:37 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:19:38 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:19:38 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:19:40 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 09:19:40 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 09:49:43 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:49:43 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:49:43 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:49:43 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:49:43 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:49:43 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:49:44 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:49:44 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:49:44 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:49:44 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:49:44 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:49:46 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 09:49:46 - server.gui - INFO - LoginDialog 已关闭，返回 success=False
+2026-01-05 09:49:46 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 09:49:49 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:49:49 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:49:49 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:49:49 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:49:49 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:49:49 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:49:49 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:49:49 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:49:49 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:49:50 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:49:50 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:49:52 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 09:49:52 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 09:54:06 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 09:54:06 - server - INFO - 正在初始化音频通知器...
+2026-01-05 09:54:06 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 09:54:06 - server - INFO - 正在初始化监控服务器...
+2026-01-05 09:54:06 - server - INFO - ServerApplication 初始化完成
+2026-01-05 09:54:06 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 09:54:07 - server.gui - INFO - 等待用户登录...
+2026-01-05 09:54:07 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 09:54:07 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 09:54:07 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 09:54:07 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 09:54:09 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 09:54:09 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 09:54:26 - server.audio_notifier - INFO - 测试音频播放: C:/Users/41909/Desktop/vo5goy.mp3
+2026-01-05 09:54:38 - server.audio_notifier - INFO - 测试音频播放: C:/Users/41909/Desktop/vo5goy.mp3
+2026-01-05 10:05:06 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:05:06 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:05:06 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:05:06 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:05:06 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:05:06 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:05:07 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:05:07 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:05:07 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:05:07 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:05:07 - server.gui - INFO - LoginDialog 已创建，进入 wait_window...
+2026-01-05 10:05:09 - server.gui - INFO - LoginDialog 已关闭，返回 success=True
+2026-01-05 10:05:09 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 10:21:36 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:21:37 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:21:37 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:21:37 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:21:37 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:21:37 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:21:38 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:21:38 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:21:38 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:21:38 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:21:38 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:21:46 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 10:21:46 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 10:21:49 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:21:49 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:21:49 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:21:49 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:21:49 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:21:49 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:21:50 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:21:50 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:21:50 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:21:50 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:21:50 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:21:56 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 10:21:56 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 10:24:24 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:24:24 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:24:25 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:24:25 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:24:25 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:24:25 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:24:25 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:24:25 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:24:26 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:24:26 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:24:26 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:24:29 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 10:24:29 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 10:25:11 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:25:11 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:25:11 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:25:11 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:25:11 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:25:11 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:25:12 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:25:12 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:25:12 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:25:12 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:25:12 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:26:31 - server.gui - INFO - 用户关闭了登录窗口
+2026-01-05 10:26:31 - server.gui - INFO - 用户取消登录，正在退出
+2026-01-05 10:26:34 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:26:34 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:26:34 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:26:34 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:26:34 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:26:34 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:26:35 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:26:35 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:26:35 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:26:35 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:26:35 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:26:38 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 10:27:12 - server.audio_notifier - INFO - 测试音频播放: C:/Users/41909/Desktop/vo5goy.mp3
+2026-01-05 10:28:03 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:28:03 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:28:04 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:28:04 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:28:04 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:28:04 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:28:05 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:28:05 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:28:05 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:28:05 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:28:05 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:28:09 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 10:28:50 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 10:33:31 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 10:33:31 - server - INFO - 正在初始化音频通知器...
+2026-01-05 10:33:31 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 10:33:31 - server - INFO - 正在初始化监控服务器...
+2026-01-05 10:33:31 - server - INFO - ServerApplication 初始化完成
+2026-01-05 10:33:31 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 10:33:32 - server.gui - INFO - 等待用户登录...
+2026-01-05 10:33:32 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 10:33:32 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 10:33:32 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 10:33:32 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 10:33:34 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 11:06:36 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 11:06:36 - server - INFO - 正在初始化音频通知器...
+2026-01-05 11:06:37 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 11:06:37 - server - INFO - 正在初始化监控服务器...
+2026-01-05 11:06:37 - server - INFO - ServerApplication 初始化完成
+2026-01-05 11:06:37 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 11:06:37 - server.gui - INFO - 等待用户登录...
+2026-01-05 11:06:37 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 11:06:38 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 11:06:38 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 11:06:38 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 11:06:40 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 11:34:20 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 11:34:20 - server - INFO - 正在初始化音频通知器...
+2026-01-05 11:34:20 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 11:34:20 - server - INFO - 正在初始化监控服务器...
+2026-01-05 11:34:20 - server - INFO - ServerApplication 初始化完成
+2026-01-05 11:34:20 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 11:34:21 - server.gui - INFO - 等待用户登录...
+2026-01-05 11:34:21 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 11:34:21 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 11:34:21 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 11:34:21 - server.gui - ERROR - 刷新用户列表失败: 'ServerGUI' object has no attribute 'users_tree'
+2026-01-05 11:34:23 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 13:09:59 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 13:10:00 - server - INFO - 正在初始化音频通知器...
+2026-01-05 13:10:00 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 13:10:00 - server - INFO - 正在初始化监控服务器...
+2026-01-05 13:10:00 - server - INFO - ServerApplication 初始化完成
+2026-01-05 13:10:00 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 13:10:01 - server.gui - INFO - 等待用户登录...
+2026-01-05 13:10:01 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 13:10:01 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 13:10:01 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 13:10:04 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 13:24:17 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 13:24:17 - server - INFO - 正在初始化音频通知器...
+2026-01-05 13:24:17 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 13:24:17 - server - INFO - 正在初始化监控服务器...
+2026-01-05 13:24:17 - server - INFO - ServerApplication 初始化完成
+2026-01-05 13:24:17 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 13:24:18 - server.gui - INFO - 等待用户登录...
+2026-01-05 13:24:18 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 13:24:18 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 13:24:18 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 13:24:21 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 13:31:29 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 13:31:29 - server - INFO - 正在初始化音频通知器...
+2026-01-05 13:31:29 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 13:31:29 - server - INFO - 正在初始化监控服务器...
+2026-01-05 13:31:29 - server - INFO - ServerApplication 初始化完成
+2026-01-05 13:31:29 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 13:31:30 - server.gui - INFO - 等待用户登录...
+2026-01-05 13:31:30 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 13:31:30 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 13:31:30 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 13:31:32 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 13:32:06 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 13:32:12 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 13:32:22 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 13:52:05 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 13:52:05 - server - INFO - 正在初始化音频通知器...
+2026-01-05 13:52:05 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 13:52:05 - server - INFO - 正在初始化监控服务器...
+2026-01-05 13:52:05 - server - INFO - ServerApplication 初始化完成
+2026-01-05 13:52:05 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 13:52:06 - server.gui - INFO - 等待用户登录...
+2026-01-05 13:52:06 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 13:52:06 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 13:52:06 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 13:52:09 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 14:06:16 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 14:06:23 - server.audio_notifier - INFO - 测试音频播放: server/assets/sounds\sound_18de26f9c93d4eb4aef8bdabd623dfd6.mp3
+2026-01-05 14:08:01 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 14:08:01 - server - INFO - 正在初始化音频通知器...
+2026-01-05 14:08:01 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 14:08:01 - server - INFO - 正在初始化监控服务器...
+2026-01-05 14:08:01 - server - INFO - ServerApplication 初始化完成
+2026-01-05 14:08:01 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 14:08:02 - server.gui - INFO - 等待用户登录...
+2026-01-05 14:08:02 - server.gui - INFO - 正在创建登录对话框窗口...
+2026-01-05 14:08:02 - server.gui - INFO - 正在初始化登录界面控件...
+2026-01-05 14:08:02 - server.gui - INFO - 登录对话框准备就绪
+2026-01-05 14:08:04 - server.gui - INFO - 登录成功: admin, 进入主界面
+2026-01-05 15:02:20 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 15:02:20 - server - INFO - 正在初始化音频通知器...
+2026-01-05 15:02:20 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 15:02:20 - server - INFO - 正在初始化监控服务器...
+2026-01-05 15:02:20 - server - INFO - ServerApplication 初始化完成
+2026-01-05 15:02:20 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 15:07:21 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 15:07:21 - server - INFO - 正在初始化音频通知器...
+2026-01-05 15:07:21 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 15:07:21 - server - INFO - 正在初始化监控服务器...
+2026-01-05 15:07:21 - server - INFO - ServerApplication 初始化完成
+2026-01-05 15:07:21 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 15:07:38 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 15:07:39 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 15:55:48 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 15:55:48 - server - INFO - 正在初始化音频通知器...
+2026-01-05 15:55:48 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 15:55:48 - server - INFO - 正在初始化监控服务器...
+2026-01-05 15:55:48 - server - INFO - ServerApplication 初始化完成
+2026-01-05 15:55:48 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 15:56:00 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 15:56:01 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 16:10:12 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 16:10:12 - server - INFO - 正在初始化音频通知器...
+2026-01-05 16:10:12 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 16:10:12 - server - INFO - 正在初始化监控服务器...
+2026-01-05 16:10:12 - server - INFO - ServerApplication 初始化完成
+2026-01-05 16:10:12 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 16:10:17 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 16:10:18 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 16:10:39 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 16:10:40 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 16:10:45 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-05 16:10:45 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-05 16:10:45 - server.websocket_server - INFO - 本机IP地址: 172.19.0.1
+2026-01-05 16:10:45 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-05 16:10:45 - server - INFO - 服务器启动完成
+2026-01-05 16:10:47 - server - INFO - 正在停止服务器...
+2026-01-05 16:10:47 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-05 16:10:47 - server - INFO - 服务器已停止
+2026-01-05 16:16:45 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 16:16:45 - server - INFO - 正在初始化音频通知器...
+2026-01-05 16:16:45 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 16:16:45 - server - INFO - 正在初始化监控服务器...
+2026-01-05 16:16:45 - server - INFO - ServerApplication 初始化完成
+2026-01-05 16:16:45 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 16:16:52 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 16:16:52 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 16:21:56 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 16:21:56 - server - INFO - 正在初始化音频通知器...
+2026-01-05 16:21:56 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 16:21:56 - server - INFO - 正在初始化监控服务器...
+2026-01-05 16:21:56 - server - INFO - ServerApplication 初始化完成
+2026-01-05 16:21:56 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 16:23:49 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 16:23:49 - server - INFO - 正在初始化音频通知器...
+2026-01-05 16:23:50 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 16:23:50 - server - INFO - 正在初始化监控服务器...
+2026-01-05 16:23:50 - server - INFO - ServerApplication 初始化完成
+2026-01-05 16:23:50 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 16:23:57 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 16:23:58 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 16:29:45 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-05 16:29:45 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-05 16:29:45 - server.websocket_server - INFO - 本机IP地址: 172.19.0.1
+2026-01-05 16:29:45 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-05 16:29:45 - server - INFO - 服务器启动完成
+2026-01-05 16:29:46 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 16:31:06 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame4.!labelframe.!treeview"
+2026-01-05 16:37:16 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 16:37:21 - server - INFO - 正在初始化音频通知器...
+2026-01-05 16:37:22 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 16:37:22 - server - INFO - 正在初始化监控服务器...
+2026-01-05 16:37:22 - server - INFO - ServerApplication 初始化完成
+2026-01-05 16:37:22 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 16:37:23 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 16:37:24 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 16:37:26 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-05 16:37:26 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-05 16:37:26 - server.websocket_server - INFO - 本机IP地址: 172.19.0.1
+2026-01-05 16:37:26 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-05 16:37:26 - server - INFO - 服务器启动完成
+2026-01-05 17:35:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:35:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:35:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:35:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:35:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:36:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:37:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:38:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:39:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:40:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:41:55 - server - INFO - 正在停止服务器...
+2026-01-05 17:41:55 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-05 17:41:55 - server - INFO - 服务器已停止
+2026-01-05 17:41:57 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-05 17:41:57 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-05 17:41:57 - server.websocket_server - INFO - 本机IP地址: 172.18.0.1
+2026-01-05 17:41:57 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-05 17:41:57 - server - INFO - 服务器启动完成
+2026-01-05 17:41:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:43 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:45 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:47 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:49 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:51 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:53 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:55 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:57 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:42:59 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:01 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:03 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:05 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:07 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:09 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:11 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:13 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:15 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:17 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:19 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:21 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:23 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:25 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:27 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:29 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:31 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:33 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:35 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:37 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:39 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:43:41 - server.gui - ERROR - 刷新客户端列表失败: invalid command name ".!frame2.!frame2.!frame2.!frame.!labelframe.!treeview"
+2026-01-05 17:46:56 - server - INFO - 正在停止服务器...
+2026-01-05 17:46:56 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-05 17:46:56 - server - INFO - 服务器已停止
+2026-01-05 17:47:03 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 17:47:03 - server - INFO - 正在初始化音频通知器...
+2026-01-05 17:47:11 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 17:47:11 - server - INFO - 正在初始化监控服务器...
+2026-01-05 17:47:11 - server - INFO - ServerApplication 初始化完成
+2026-01-05 17:47:11 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 17:47:13 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 17:47:15 - server.gui - INFO - 登录成功，进入主界面
+2026-01-05 17:47:17 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-05 17:47:17 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-05 17:47:17 - server.websocket_server - INFO - 本机IP地址: 172.18.0.1
+2026-01-05 17:47:17 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-05 17:47:17 - server - INFO - 服务器启动完成
+2026-01-05 17:56:05 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 17:56:06 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 17:56:07 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 17:56:07 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 17:56:07 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 17:56:07 - server.gui - ERROR - 刷新历史记录失败: 'DatabaseManager' object has no attribute 'get_all_records'
+2026-01-05 20:03:53 - server - INFO - 正在停止服务器...
+2026-01-05 20:03:53 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-05 20:03:53 - server - INFO - 服务器已停止
+2026-01-05 20:04:12 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-05 20:04:12 - server - INFO - 正在初始化音频通知器...
+2026-01-05 20:04:13 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-05 20:04:13 - server - INFO - 正在初始化监控服务器...
+2026-01-05 20:04:13 - server - INFO - ServerApplication 初始化完成
+2026-01-05 20:04:13 - server.gui - INFO - 创建 GUI 界面...
+2026-01-05 20:04:14 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-05 20:04:15 - server.gui - INFO - 登录成功，进入主界面
