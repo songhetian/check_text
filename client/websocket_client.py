@@ -63,9 +63,17 @@ class WebSocketClient:
 
     def start(self) -> bool:
         """启动WebSocket客户端"""
+        # 如果还在运行且未发出停止信号，则认为正在运行
         if self.loop_thread and self.loop_thread.is_alive():
-            self.logger.warning("WebSocket客户端已在运行")
-            return False
+            if not self._stop_event.is_set():
+                self.logger.warning("WebSocket客户端已在运行")
+                return False
+            else:
+                # 正在停止中，等待一会
+                self.logger.info("等待旧连接线程结束...")
+                self.loop_thread.join(timeout=2.0)
+                if self.loop_thread.is_alive():
+                    self.logger.warning("旧连接线程未能及时退出，强行启动新线程")
 
         self._stop_event.clear()
 
@@ -86,9 +94,10 @@ class WebSocketClient:
         if self.loop and not self.loop.is_closed():
             asyncio.run_coroutine_threadsafe(self._disconnect(), self.loop)
 
-        # 等待事件循环线程结束
+        # 等待事件循环线程结束 (由于是 daemon 线程，不需要阻塞 GUI 等待)
         if self.loop_thread and self.loop_thread.is_alive():
-            self.loop_thread.join(timeout=5.0)
+            # 移除阻塞调用，防止GUI卡死
+            pass
 
         self.logger.info("WebSocket客户端已停止")
 
@@ -134,10 +143,9 @@ class WebSocketClient:
             self.logger.error("事件循环未启动")
             return False
 
-        # 在事件循环中执行连接
-        future = asyncio.run_coroutine_threadsafe(self._connect(), self.loop)
+        # 直接等待内部连接方法
         try:
-            return await asyncio.wrap_future(future)
+            return await self._connect()
         except Exception as e:
             self.logger.error(f"连接服务器失败: {e}")
             return False

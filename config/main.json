@@ -11,7 +11,7 @@
   },
   "audio": {
     "enabled": true,
-    "volume": 50,
+    "volume": 200,
     "notification_interval": 5
   },
   "logging": {

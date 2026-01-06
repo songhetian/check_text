@@ -21,7 +21,7 @@ class ConfigManager:
 
         # 默认配置
         self.default_config = {
-            "server": {"host": "0.0.0.0", "port": 8765, "max_clients": 50},
+            "server": {"host": "0.0.0.0", "port": 8765, "max_clients": 200},
             "client": {
                 "scan_interval": 3,
                 "auto_discover": True,

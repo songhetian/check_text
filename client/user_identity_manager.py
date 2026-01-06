@@ -68,7 +68,7 @@ class UserIdentityManager:
         self._user_name = name
 
         # 保存到配置文件
-        if self.save_user_config(name):
+        if self.save_user_config({"user_name": name}):
             self.logger.info(f"用户姓名已设置: {name}")
             return True
         else:
@@ -103,74 +103,85 @@ class UserIdentityManager:
                     self.result = None
                     self.dialog = tk.Toplevel(inner_parent)
                     self.dialog.title("客户端登录")
-                    self.dialog.geometry("350x280")
+                    self.dialog.geometry("400x520")
                     self.dialog.resizable(False, False)
                     self.dialog.configure(bg="#f8fafc")
                     self.dialog.grab_set()
 
                     # 居中显示
                     self.dialog.update_idletasks()
-                    width = self.dialog.winfo_width()
-                    height = self.dialog.winfo_height()
+                    width = 400
+                    height = 520
                     x = (self.dialog.winfo_screenwidth() // 2) - (width // 2)
                     y = (self.dialog.winfo_screenheight() // 2) - (height // 2)
-                    self.dialog.geometry(f'+{x}+{y}')
+                    self.dialog.geometry(f'{width}x{height}+{x}+{y}')
 
-                    # 样式
-                    style = ttk.Style(self.dialog)
-                    style.configure("Login.TFrame", background="#f8fafc")
-                    style.configure("Login.TLabel", background="#f8fafc", foreground="#1e293b", font=("Microsoft YaHei", 10))
+                    self._build_ui(saved_username, saved_password, remember)
 
-                    main_frame = ttk.Frame(self.dialog, style="Login.TFrame", padding=20)
-                    main_frame.pack(fill=tk.BOTH, expand=True)
+                def _draw_rounded_rect(self, canvas, x1, y1, x2, y2, radius, **kwargs):
+                    points = [x1+radius, y1, x2-radius, y1, x2, y1, x2, y1+radius, x2, y2-radius, x2, y2, x2-radius, y2, x1+radius, y2, x1, y2, x1, y2-radius, x1, y1+radius, x1, y1]
+                    return canvas.create_polygon(points, **kwargs, smooth=True)
 
-                    tk.Label(
-                        main_frame, text="欢迎使用监控系统", font=("Microsoft YaHei", 14, "bold"),
-                        bg="#f8fafc", fg="#2563eb"
-                    ).pack(pady=(0, 20))
+                def _create_rounded_button(self, parent, text, command, bg="#2563eb"):
+                    canvas = tk.Canvas(parent, width=320, height=45, bg="white", highlightthickness=0, cursor="hand2")
+                    rect_id = self._draw_rounded_rect(canvas, 1, 1, 319, 44, 12, fill=bg)
+                    canvas.create_text(160, 22, text=text, fill="white", font=("Microsoft YaHei", 10, "bold"))
+
+                    def on_enter(e): canvas.itemconfig(rect_id, fill="#1d4ed8")
+                    def on_leave(e): canvas.itemconfig(rect_id, fill=bg)
+                    def on_click(e): command()
+
+                    canvas.bind("<Enter>", on_enter)
+                    canvas.bind("<Leave>", on_leave)
+                    canvas.bind("<Button-1>", on_click)
+                    return canvas
+
+                def _build_ui(self, saved_user, saved_password, remember):
+                    # 主容器
+                    main_frame = tk.Frame(self.dialog, bg="white", highlightthickness=1, highlightbackground="#e2e8f0")
+                    main_frame.place(relx=0.5, rely=0.5, anchor="center", width=360, height=480)
+
+                    # 标题区
+                    header = tk.Frame(main_frame, bg="white")
+                    header.pack(fill=tk.X, pady=(40, 30))
+                    tk.Label(header, text="安全监控客户端", font=("Microsoft YaHei", 16, "bold"), bg="white", fg="#1e293b").pack()
+                    tk.Label(header, text="请登录您的账户", font=("Microsoft YaHei", 9), bg="white", fg="#64748b").pack(pady=5)
+
+                    # 输入容器
+                    input_container = tk.Frame(main_frame, bg="white", padx=20)
+                    input_container.pack(fill=tk.X)
 
                     # 账号
-                    f1 = ttk.Frame(main_frame, style="Login.TFrame")
-                    f1.pack(fill=tk.X, pady=8)
-                    ttk.Label(f1, text="账号:", style="Login.TLabel", width=6).pack(side=tk.LEFT)
-
-                    e1_border = tk.Frame(f1, bg="white", highlightthickness=1, highlightbackground="#e2e8f0", padx=5, pady=5)
-                    e1_border.pack(side=tk.LEFT, fill=tk.X, expand=True)
-                    self.e1 = tk.Entry(e1_border, font=("Microsoft YaHei", 11), relief="flat")
-                    self.e1.pack(fill=tk.X)
-                    if saved_username:
-                        self.e1.insert(0, saved_username)
+                    tk.Label(input_container, text="管理员账号", font=("Microsoft YaHei", 9, "bold"), bg="white", fg="#475569").pack(anchor=tk.W, pady=(10, 5))
+                    u_canvas = tk.Canvas(input_container, width=320, height=42, bg="white", highlightthickness=0)
+                    u_canvas.pack(fill=tk.X)
+                    self._draw_rounded_rect(u_canvas, 1, 1, 319, 41, 10, fill="white", outline="#cbd5e1")
+                    self.e1 = tk.Entry(u_canvas, font=("Microsoft YaHei", 11), relief="flat", bg="white")
+                    u_canvas.create_window(160, 21, window=self.e1, width=280)
+                    if saved_user:
+                        self.e1.insert(0, saved_user)
 
                     # 密码
-                    f2 = ttk.Frame(main_frame, style="Login.TFrame")
-                    f2.pack(fill=tk.X, pady=8)
-                    ttk.Label(f2, text="密码:", style="Login.TLabel", width=6).pack(side=tk.LEFT)
-
-                    e2_border = tk.Frame(f2, bg="white", highlightthickness=1, highlightbackground="#e2e8f0", padx=5, pady=5)
-                    e2_border.pack(side=tk.LEFT, fill=tk.X, expand=True)
-                    self.e2 = tk.Entry(e2_border, show="*", font=("Microsoft YaHei", 11), relief="flat")
-                    self.e2.pack(fill=tk.X)
+                    tk.Label(input_container, text="访问密码", font=("Microsoft YaHei", 9, "bold"), bg="white", fg="#475569").pack(anchor=tk.W, pady=(20, 5))
+                    p_canvas = tk.Canvas(input_container, width=320, height=42, bg="white", highlightthickness=0)
+                    p_canvas.pack(fill=tk.X)
+                    self._draw_rounded_rect(p_canvas, 1, 1, 319, 41, 10, fill="white", outline="#cbd5e1")
+                    self.e2 = tk.Entry(p_canvas, show="*", font=("Microsoft YaHei", 11), relief="flat", bg="white")
+                    p_canvas.create_window(160, 21, window=self.e2, width=280)
                     if saved_password:
                         self.e2.insert(0, saved_password)
 
                     # 记住密码
                     self.remember_var = tk.BooleanVar(value=remember)
                     self.cb = tk.Checkbutton(
-                        main_frame, text="记住密码", variable=self.remember_var,
-                        bg="#f8fafc", font=("Microsoft YaHei", 9),
-                        fg="#64748b", activebackground="#f8fafc", highlightthickness=0
+                        input_container, text="在此设备上记住登录信息", variable=self.remember_var,
+                        bg="white", font=("Microsoft YaHei", 9),
+                        fg="#64748b", activebackground="white", highlightthickness=0
                     )
-                    self.cb.pack(anchor=tk.W, pady=5)
+                    self.cb.pack(anchor=tk.W, pady=20)
 
                     # 按钮
-                    btn_frame = ttk.Frame(main_frame, style="Login.TFrame")
-                    btn_frame.pack(fill=tk.X, pady=15)
-
-                    self.ok_btn = tk.Button(
-                        btn_frame, text="登录", command=self.on_ok,
-                        bg="#2563eb", fg="white", font=("Microsoft YaHei", 10, "bold"),
-                        relief="flat", pady=8, cursor="hand2"
-                    )
+                    self.ok_btn = self._create_rounded_button(input_container, "登 录 系 统", self.on_ok)
                     self.ok_btn.pack(fill=tk.X)
 
                     self.e2.bind("<Return>", lambda e: self.on_ok())

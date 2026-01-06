@@ -33,10 +33,10 @@ class TextMatcher:
         """
         if self.validate_pattern(monitor_text.text, monitor_text.match_type):
             self.patterns[monitor_text.id] = monitor_text
-            self.logger.debug(f"添加监控模式: {monitor_text.id} - {monitor_text.text}")
+            self.logger.info(f"添加监控模式: {monitor_text.id} - '{monitor_text.text}' ({monitor_text.match_type})")
         else:
             self.logger.warning(
-                f"无效的监控模式: {monitor_text.text} ({monitor_text.match_type})"
+                f"无效的监控模式: '{monitor_text.text}' ({monitor_text.match_type})"
             )
 
     def remove_pattern(self, pattern_id: str) -> bool:
@@ -186,7 +186,10 @@ class TextMatcher:
         for monitor_text in monitor_texts:
             self.add_pattern(monitor_text)
 
-        self.logger.info(f"更新监控模式，共 {len(self.patterns)} 个有效模式")
+        if not self.patterns:
+            self.logger.warning("警告: 未加载任何监控关键词！请在配置页面添加关键词 (例如 '错误')")
+        else:
+            self.logger.info(f"更新监控模式，共 {len(self.patterns)} 个有效模式")
 
     def get_pattern_count(self) -> int:
         """

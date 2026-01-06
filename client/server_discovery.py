@@ -15,7 +15,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 class ServerDiscovery:
     """服务器发现器"""
 
-    def __init__(self, port_range: Tuple[int, int] = (8000, 9000)):
+    # 默认只扫描常用端口，避免大量端口扫描导致的卡顿
+    def __init__(self, port_range: Tuple[int, int] = (8765, 8770)): # 原来是 8000-9000
         """
             初始化服务器发现器
         Args:
@@ -33,6 +34,11 @@ class ServerDiscovery:
             Callable[ [List[Tuple[str, int, str]]], None]
         ] = None
 
+    def stop_scan(self) -> None:
+        """停止当前的扫描"""
+        self._stop_event.set()
+        self.logger.info("已发送停止扫描信号")
+
     def scan_network(self, timeout: float = 2.0) -> List[Tuple[str, int, str]]:
         """
         扫描网络寻找可用的监控服务器
@@ -43,46 +49,50 @@ class ServerDiscovery:
         Returns:
             发现的服务器列表 [(host, port, admin_name), ...]
         """
+        self._stop_event.clear()
         self.logger.info(
             f"开始扫描网络，端口范围: {self.port_range[0]}-{self.port_range[1]}"
         )
 
-        # 获取本地网络IP范围
         local_ips = self._get_local_network_ips()
         servers_found = []
 
-        # 使用线程池并发扫描
-        with ThreadPoolExecutor(max_workers=50) as executor:
-            # 提交所有扫描任务
-            futures = []
+        # 减少并发数，避免启动大量线程导致 GIL 锁竞争或 CPU 占用过高导致主线程卡顿
+        with ThreadPoolExecutor(max_workers=20) as executor:
+            future_to_addr = {}
             for ip in local_ips:
+                if self._stop_event.is_set():
+                    break
                 for port in range(self.port_range[0], self.port_range[1] + 1):
                     if self._stop_event.is_set():
                         break
                     future = executor.submit(
                         self._test_server_connection, ip, port, timeout
                     )
-                    futures.append((future, ip, port))
+                    future_to_addr[future] = (ip, port)
 
-            # 收集结果
-            for future, ip, port in futures:
+            for future in as_completed(future_to_addr):
                 if self._stop_event.is_set():
+                    self.logger.info("扫描已被用户中断")
+                    for f in future_to_addr:
+                        f.cancel()
                     break
+
+                ip, port = future_to_addr[future]
                 try:
-                    success, admin_name = future.result(timeout=timeout + 1)
+                    success, admin_name = future.result()
                     if success:
-                        server_addr = (ip, port, admin_name)
+                        server_addr = (ip, port, admin_name or "未知管理员")
                         servers_found.append(server_addr)
                         self.logger.info(f"发现服务器: {ip}:{port} (管理员: {admin_name})")
 
-                        # 调用回调函数
                         if self.on_server_found:
                             try:
                                 self.on_server_found(ip, port, admin_name)
                             except Exception as e:
                                 self.logger.error(f"服务器发现回调失败: {e}")
-                except Exception as e:
-                    self.logger.debug(f"扫描 {ip}:{port} 失败: {e}")
+                except Exception:
+                    pass
 
         self.logger.info(f"网络扫描完成，发现 {len(servers_found)} 个服务器")
         return servers_found
@@ -145,27 +155,47 @@ class ServerDiscovery:
             with socket.create_connection((host, port), timeout=timeout) as sock:
                 # 发送简单的HTTP请求来测试WebSocket服务器
                 sock.send(
-                    b"GET / HTTP/1.1\r\nHost: %s:%d\r\n\r\n" % (host.encode(), port)
+                    b"GET / HTTP/1.1\r\nHost: %s:%d\r\nConnection: close\r\n\r\n" % (host.encode(), port)
                 )
-                response = sock.recv(2048) # 增加缓冲区以确保完整接收JSON
 
-                # 检查是否是WebSocket服务器的响应，或者包含管理员信息
+                # 设置一个读取超时，稍短于连接超时
+                sock.settimeout(timeout)
+                response = b""
+                try:
+                    while True:
+                        data = sock.recv(1024)
+                        if not data:
+                            break
+                        response += data
+                        if b"\r\n\r\n" in response and len(response) > 500: # 稍微多读一点确保读完Header
+                            break
+                        if len(response) > 4096: # 限制读取大小
+                            break
+                except socket.timeout:
+                    pass
+
                 decoded_resp = response.decode("utf-8", errors="ignore")
 
-                # 如果是 JSON 格式的发现响应
-                if "application/json" in decoded_resp:
+                # 检查是否是 JSON 格式的发现响应
+                if "{" in decoded_resp and "admin_name" in decoded_resp:
                     try:
-                        # 简单的 JSON 提取，跳过 HTTP 头部
-                        json_str = decoded_resp.split("\r\n\r\n", 1)[1]
-                        server_info = json.loads(json_str)
-                        if server_info.get("type") == "monitoring_server":
-                            return True, server_info.get("admin_name", "未知管理员")
-                    except:
+                        # 尝试寻找 JSON 部分
+                        start_idx = decoded_resp.find("{")
+                        if start_idx != -1:
+                            json_str = decoded_resp[start_idx:]
+                            # 寻找最后一个 }
+                            end_idx = json_str.rfind("}")
+                            if end_idx != -1:
+                                json_str = json_str[:end_idx+1]
+                                server_info = json.loads(json_str)
+                                if server_info.get("status") == "running" or server_info.get("type") == "monitoring_server":
+                                    return True, server_info.get("admin_name", "未知管理员")
+                    except Exception:
                         pass
 
                 # 兼容旧版本或普通的 WebSocket 升级响应
-                if b"websocket" in response.lower() or b"upgrade" in response.lower():
-                    return True, "未知"
+                if "websocket" in decoded_resp.lower() or "upgrade" in decoded_resp.lower():
+                    return True, "未知管理员"
 
         except (socket.timeout, socket.error, ConnectionRefusedError):
             pass
@@ -206,8 +236,10 @@ class ServerDiscovery:
         self._discovery_active = False
         self._stop_event.set()
 
+        # 等待事件循环线程结束 (由于是 daemon 线程，不需要阻塞 GUI 等待)
         if self._discovery_thread and self._discovery_thread.is_alive():
-            self._discovery_thread.join(timeout=5.0)
+            # self._discovery_thread.join(timeout=5.0)
+            pass
 
         self.logger.info("服务器发现已停止")
 

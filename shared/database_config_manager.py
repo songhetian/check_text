@@ -5,6 +5,7 @@
 import logging
 import json
 import shutil
+import copy
 from pathlib import Path
 from typing import Dict, Any, Optional
 from shared.database_manager import DatabaseManager
@@ -112,8 +113,8 @@ class DatabaseConfigManager:
                 self.logger.error("配置验证失败，拒绝保存")
                 return False
 
-            # 分离监控文字配置
-            config_copy = config.copy()
+            # 分离监控文字配置 (使用深拷贝避免修改原始配置对象)
+            config_copy = copy.deepcopy(config)
             monitor_texts = config_copy.get("monitor", {}).pop("texts", [])
 
             # 保存主配置

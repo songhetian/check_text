@@ -6,29 +6,11 @@ import logging
 from typing import List, Optional, Tuple
 from PIL import Image
 
-# 尝试导入EasyOCR，如果失败则使用模拟版本
-try:
-    import easyocr
+# 默认不导入 easyocr，在需要时懒加载
+EASYOCR_AVAILABLE = False
+easyocr = None
 
-    EASYOCR_AVAILABLE = True
-except (ImportError, OSError, Exception) as e:
-    EASYOCR_AVAILABLE = False
-
-    # 创建模拟的easyocr模块
-    class MockEasyOCR:
-        class Reader:
-            def __init__(self, languages, gpu=False):
-                self.languages = languages
-                self.gpu = gpu
-
-            def readtext(self, image_array):
-                # 返回模拟的OCR结果
-                return [
-                    ([[0, 0], [100, 0], [100, 30], [0, 30]], "SAMPLE", 0.9),
-                    ([[0, 40], [80, 40], [80, 70], [0, 70]], "TEXT", 0.8),
-                ]
-
-    easyocr = MockEasyOCR()
+from shared.models import Region
 
 from shared.models import Region
 
@@ -50,22 +32,43 @@ class OCRProcessor:
         self._reader: Optional[easyocr.Reader] = None
         self.logger = logging.getLogger(__name__)
 
-    def _get_reader(self) -> easyocr.Reader:
+    def _get_reader(self):
         """
         获取OCR读取器实例（懒加载）
-
-        Returns:
-            EasyOCR Reader实例
         """
+        global easyocr, EASYOCR_AVAILABLE
+
         if self._reader is None:
             try:
+                # 尝试导入
+                if easyocr is None:
+                    try:
+                        import easyocr as eocr
+                        easyocr = eocr
+                        EASYOCR_AVAILABLE = True
+                    except (ImportError, OSError, Exception):
+                        EASYOCR_AVAILABLE = False
+
+                        # 创建模拟环境
+                        class MockReader:
+                            def __init__(self, languages, gpu=False): pass
+                            def readtext(self, image_array):
+                                return [([[0, 0], [100, 0], [100, 30], [0, 30]], "SAMPLE", 0.9)]
+
+                        class MockEasyOCR:
+                            Reader = MockReader
+
+                        easyocr = MockEasyOCR()
+
+                # 初始化 Reader
                 self._reader = easyocr.Reader(self.languages, gpu=False)
                 if EASYOCR_AVAILABLE:
-                    self.logger.info(f"OCR引擎初始化成功，支持语言: {self.languages}")
+                    self.logger.info(f"OCR引擎异步加载成功，支持语言: {self.languages}")
                 else:
                     self.logger.warning("使用模拟OCR引擎（EasyOCR不可用）")
+
             except Exception as e:
-                self.logger.error(f"OCR引擎初始化失败: {e}")
+                self.logger.error(f"OCR引擎初始化失败: {e}", exc_info=True)
                 raise
 
         return self._reader
@@ -120,15 +123,12 @@ class OCRProcessor:
                 results = reader.readtext(image_array)
 
                 # 提取文字内容
-                texts = []
-                for bbox, text, confidence in results:
-                    # 只保留置信度较高的结果
-                    if confidence > 0.5:
-                        cleaned_text = text.strip()
-                        if cleaned_text:  # 确保文字不为空
-                            texts.append(cleaned_text)
+                # 只保留置信度较高的结果
+                filtered_results = [item for item in results if item[2] > 0.5]
+                # 提取文字并去除空白
+                texts = [text.strip() for _, text, _ in filtered_results if text.strip()]
 
-                self.logger.debug(f"OCR识别到 {len(texts)} 个文字片段")
+                self.logger.info(f"OCR识别结果: {texts}, 数量: {len(texts)}")
                 return texts
 
             except ImportError as e:

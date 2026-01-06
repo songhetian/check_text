@@ -47,6 +47,9 @@ class MonitoringClient:
         self.user_name = self.identity_manager.get_user_name() or "未知用户"
         self._password = self.identity_manager.get_password()
 
+        # 服务器连接地址
+        self.server_url = None
+
         # 组件初始化
         self.screen_capture = ScreenCapture()
         self.ocr_processor = OCRProcessor()
@@ -58,7 +61,12 @@ class MonitoringClient:
         self.websocket_client = WebSocketClient(self.client_id, self.user_name)
 
         # 配置和状态
-        self.config: Optional[MonitorConfig] = None
+        self.config: Optional[MonitorConfig] = MonitorConfig(
+            monitor_texts=[],
+            scan_interval=3,
+            scan_region=None,
+            match_modes=["contains", "exact", "regex"]
+        )
         self.is_monitoring = False
         self._monitoring_thread: Optional[threading.Thread] = None
         self._stop_event = threading.Event()
@@ -68,7 +76,11 @@ class MonitoringClient:
         self.connected_to_server = False
         self.server_url: Optional[str] = None
 
-        # 回调函数
+        # 网络回调函数 (由外部 GUI 设置)
+        self.on_server_found_ext: Optional[Callable[[str, int, str], None]] = None
+        self.on_discovery_complete_ext: Optional[Callable[[List[tuple]], None]] = None
+
+        # 业务回调函数
         self.on_match_found: Optional[Callable[[MatchEvent], None]] = None
         self.on_connected: Optional[Callable[[], None]] = None
         self.on_disconnected: Optional[Callable[[], None]] = None
@@ -102,9 +114,23 @@ class MonitoringClient:
         if not self.connected_to_server and not self.server_url:
             self.connect_to_server(server_url)
 
+        # 通知外部回调 (GUI层)
+        if self.on_server_found_ext:
+            try:
+                self.on_server_found_ext(host, port, admin_name)
+            except Exception as e:
+                self.logger.error(f"外部发现回调失败: {e}")
+
     def _on_discovery_complete(self, servers: List[tuple]) -> None:
         """服务器发现完成回调"""
         self.logger.info(f"服务器发现完成，共发现 {len(servers)} 个服务器")
+
+        # 通知外部回调
+        if self.on_discovery_complete_ext:
+            try:
+                self.on_discovery_complete_ext(servers)
+            except Exception as e:
+                self.logger.error(f"外部发现完成回调失败: {e}")
 
     def _on_websocket_connected(self) -> None:
         """WebSocket连接成功回调"""
@@ -266,7 +292,7 @@ class MonitoringClient:
         try:
             # 加载客户端配置
             config = self.config_manager.load_config()
-            port_range = config.get("client", {}).get("port_range", [8000, 9000])
+            port_range = config.get("client", {}).get("port_range", [8765, 8770])
 
             # 设置端口范围
             self.server_discovery.port_range = (port_range[0], port_range[1])
@@ -306,8 +332,15 @@ class MonitoringClient:
             ):
                 self.websocket_client.start()
 
-            # 连接到服务器
-            self.websocket_client.connect_to_server(server_url)
+            # 连接到服务器 (这是异步操作，需要提交到事件循环)
+            if self.websocket_client.loop and not self.websocket_client.loop.is_closed():
+                asyncio.run_coroutine_threadsafe(
+                    self.websocket_client.connect_to_server(server_url),
+                    self.websocket_client.loop
+                )
+            else:
+                self.logger.error("WebSocket 事件循环未运行，无法连接")
+                return False
 
             self.logger.info(f"开始连接到服务器: {server_url}")
             return True
@@ -318,6 +351,16 @@ class MonitoringClient:
 
     def disconnect_from_server(self) -> None:
         """断开服务器连接"""
+        # 尝试发送断开状态
+        if self.connected_to_server and self.websocket_client.loop and not self.websocket_client.loop.is_closed():
+             try:
+                asyncio.run_coroutine_threadsafe(
+                    self.websocket_client.send_status_update("disconnected"),
+                    self.websocket_client.loop
+                )
+             except Exception:
+                pass
+
         self.websocket_client.stop()
         self.connected_to_server = False
         self.server_url = None
@@ -425,9 +468,10 @@ class MonitoringClient:
             except Exception as e:
                 self.logger.error(f"发送停止监控状态失败: {e}")
 
-        # 等待监控线程结束
+        # 等待监控线程结束 (由于是 daemon 线程，不需要阻塞 GUI 等待)
         if self._monitoring_thread and self._monitoring_thread.is_alive():
-            self._monitoring_thread.join(timeout=5.0)
+            # self._monitoring_thread.join(timeout=5.0)
+            pass
 
         self.logger.info("监控已停止")
 
@@ -701,6 +745,10 @@ class MonitoringClient:
             发现的服务器列表
         """
         return self.server_discovery.scan_network()
+
+    def stop_scan(self) -> None:
+        """停止当前的扫描"""
+        self.server_discovery.stop_scan()
 
     def send_status_update(self, status: str) -> bool:
         """

@@ -242,8 +242,11 @@ class MonitoringServer:
         password = data.get("password")
 
         if not user_name or not password:
+            self.logger.warning(f"客户端 {client_id} 登录失败: 缺少参数 user_name={user_name}")
             await self.send_message_to_client(client_id, {"type": "login_response", "success": False, "message": "缺少用户名或密码"})
             return
+
+        self.logger.info(f"收到客户端登录请求: client_id={client_id}, user={user_name}")
 
         # 验证用户
         user_info = None
@@ -252,6 +255,9 @@ class MonitoringServer:
                 user_info = self.history_manager.verify_user(user_name, password)
             except Exception as e:
                 self.logger.error(f"调用数据库验证失败: {e}")
+
+        if not user_info:
+             self.logger.warning(f"用户验证失败: user={user_name}")
 
         if user_info:
             # 验证登录类型 (客户端只能由普通用户登录)
@@ -271,6 +277,7 @@ class MonitoringServer:
             self.client_info[client_id].user_id = user_info["user_id"]
             self.client_info[client_id].user_name = user_info["user_name"]
             self.client_info[client_id].status = "connected"
+            self.logger.info(f"更新客户端状态: client_id={client_id}, user={self.client_info[client_id].user_name}")
 
             # 更新数据库状态
             try:

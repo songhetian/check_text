@@ -460,7 +460,7 @@ class ServerGUI:
         list_frame.pack(fill=tk.BOTH, expand=True, padx=5, pady=5)
 
         # 创建Treeview
-        columns = ("ID", "用户姓名", "IP地址", "连接时间", "监控状态", "最后活动")
+        columns = ("用户姓名", "IP地址", "连接时间", "监控状态", "最后活动")
         self.clients_tree = ttk.Treeview(
             list_frame, columns=columns, show="headings", height=10
         )
@@ -470,8 +470,6 @@ class ServerGUI:
             self.clients_tree.heading(col, text=col)
             if col == "监控状态":
                 width = 120
-            elif col == "ID":
-                width = 80
             else:
                 width = 150
             self.clients_tree.column(col, width=width, anchor="center")
@@ -1154,7 +1152,6 @@ class ServerGUI:
                     "",
                     tk.END,
                     values=(
-                        client.get("client_id", ""),
                         user_name,
                         ip_address,
                         connection_time,
@@ -1455,6 +1452,35 @@ class ServerGUI:
         self.root.wait_window(dialog.dialog)
         if dialog.success:
             self.refresh_monitor_config()
+
+    def start_update_timer(self):
+        """启动定时更新"""
+        self._update_loop()
+
+    def _update_loop(self):
+        """定时更新循环"""
+        try:
+            if self.server_running:
+                # 只有当当前视图是"客户端状态"时才频繁刷新列表
+                if self.current_view == "clients":
+                     self.refresh_clients()
+
+                # 更新状态栏统计信息
+                self._update_status_bar()
+        except Exception as e:
+            pass # 避免定时器错误刷屏
+        finally:
+            # 每2秒刷新一次
+            if self.root:
+                self.root.after(2000, self._update_loop)
+
+    def _update_status_bar(self):
+        """更新状态栏信息"""
+        try:
+            if hasattr(self, "client_count_label") and self.client_count_label.winfo_exists():
+                count = self.app.get_server_status().get("client_count", 0)
+                self.client_count_label.config(text=f"连接客户端: {count}")
+        except: pass
 
     def add_monitor_text(self):
         """添加监控文字 (过时模式, 保留防止报错)"""
