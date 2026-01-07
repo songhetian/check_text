@@ -12,6 +12,12 @@ import http
 from datetime import datetime
 from typing import Dict, Set, Optional
 from websockets.server import WebSocketServerProtocol
+import sys
+
+# 添加项目根目录到路径
+project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
 from shared.models import (
     WebSocketMessage,
@@ -68,7 +74,7 @@ class MonitoringServer:
                 self.handle_client,
                 server_host,
                 server_port,
-                process_request=self.process_request
+                process_request=self.process_request,
             )
             self.running = True
 
@@ -106,17 +112,20 @@ class MonitoringServer:
 
     async def process_request(self, path, request_headers):
         """处理HTTP请求（用于服务器发现）"""
-        if "Upgrade" not in request_headers or request_headers["Upgrade"].lower() != "websocket":
+        if (
+            "Upgrade" not in request_headers
+            or request_headers["Upgrade"].lower() != "websocket"
+        ):
             info = {
                 "admin_name": self.admin_name,
                 "port": self.port,
                 "status": "running",
-                "type": "monitoring_server"
+                "type": "monitoring_server",
             }
             return (
                 http.HTTPStatus.OK,
                 [("Content-Type", "application/json")],
-                json.dumps(info, ensure_ascii=False).encode("utf-8")
+                json.dumps(info, ensure_ascii=False).encode("utf-8"),
             )
         return None
 
@@ -162,10 +171,14 @@ class MonitoringServer:
                 if hasattr(self, "history_manager") and self.history_manager:
                     try:
                         self.history_manager.update_client_status(
-                            client_id, getattr(info, "user_id", None), info.user_name,
-                            info.ip_address, "disconnected"
+                            client_id,
+                            getattr(info, "user_id", None),
+                            info.user_name,
+                            info.ip_address,
+                            "disconnected",
                         )
-                    except: pass
+                    except:
+                        pass
 
             # 清理客户端信息
             self.clients.pop(client_id, None)
@@ -211,7 +224,9 @@ class MonitoringServer:
         try:
             # 安全性检查：防止目录遍历
             if ".." in filename or "/" in filename or "\\" in filename:
-                self.logger.warning(f"检测到非法文件名请求: {filename} from {client_id}")
+                self.logger.warning(
+                    f"检测到非法文件名请求: {filename} from {client_id}"
+                )
                 return
 
             # 统一使用服务器资源目录
@@ -221,18 +236,21 @@ class MonitoringServer:
                 with open(asset_path, "rb") as f:
                     file_data = base64.b64encode(f.read()).decode("utf-8")
 
-                await self.send_message_to_client(client_id, {
-                    "type": "sound_file_response",
-                    "filename": filename,
-                    "data": file_data
-                })
+                await self.send_message_to_client(
+                    client_id,
+                    {
+                        "type": "sound_file_response",
+                        "filename": filename,
+                        "data": file_data,
+                    },
+                )
                 self.logger.debug(f"已发送提示音文件: {filename} to {client_id}")
             else:
                 self.logger.warning(f"提示音文件不存在: {filename}")
-                await self.send_message_to_client(client_id, {
-                    "type": "error",
-                    "message": f"Sound file {filename} not found"
-                })
+                await self.send_message_to_client(
+                    client_id,
+                    {"type": "error", "message": f"Sound file {filename} not found"},
+                )
         except Exception as e:
             self.logger.error(f"发送提示音文件失败: {e}")
 
@@ -242,7 +260,14 @@ class MonitoringServer:
         password = data.get("password")
 
         if not user_name or not password:
-            await self.send_message_to_client(client_id, {"type": "login_response", "success": False, "message": "缺少用户名或密码"})
+            await self.send_message_to_client(
+                client_id,
+                {
+                    "type": "login_response",
+                    "success": False,
+                    "message": "缺少用户名或密码",
+                },
+            )
             return
 
         # 验证用户
@@ -250,8 +275,28 @@ class MonitoringServer:
         if hasattr(self, "history_manager") and self.history_manager:
             try:
                 user_info = self.history_manager.verify_user(user_name, password)
+                if user_info and "error" in user_info:
+                    # 如果返回错误信息，说明验证失败
+                    error_msg = user_info["error"]
+                    if error_msg == "account_deactivated":
+                        await self.send_message_to_client(
+                            client_id,
+                            {
+                                "type": "login_response",
+                                "success": False,
+                                "message": "账号已被停用",
+                            },
+                        )
+                        self.logger.warning(
+                            f"客户端 {client_id} 登录失败: {user_name} - 账号已被停用"
+                        )
+                        return
             except Exception as e:
                 self.logger.error(f"调用数据库验证失败: {e}")
+
+        # 检查是否返回了错误信息
+        if user_info and isinstance(user_info, dict) and "error" in user_info:
+            user_info = None  # 将user_info设为None，表示验证失败
 
         if user_info:
             # 验证登录类型 (客户端只能由普通用户登录)
@@ -259,12 +304,13 @@ class MonitoringServer:
             is_valid, error_msg = validate_login_type(role, "client")
 
             if not is_valid:
-                self.logger.warning(f"客户端 {client_id} 登录被拒绝: {user_name} ({role}) - {error_msg}")
-                await self.send_message_to_client(client_id, {
-                    "type": "login_response",
-                    "success": False,
-                    "message": error_msg
-                })
+                self.logger.warning(
+                    f"客户端 {client_id} 登录被拒绝: {user_name} ({role}) - {error_msg}"
+                )
+                await self.send_message_to_client(
+                    client_id,
+                    {"type": "login_response", "success": False, "message": error_msg},
+                )
                 return
 
             # 登录成功
@@ -275,24 +321,34 @@ class MonitoringServer:
             # 更新数据库状态
             try:
                 self.history_manager.update_client_status(
-                    client_id, user_info["user_id"], user_info["user_name"],
-                    self.client_info[client_id].ip_address, "connected",
-                    client_info=data.get("client_info")
+                    client_id,
+                    user_info["user_id"],
+                    user_info["user_name"],
+                    self.client_info[client_id].ip_address,
+                    "connected",
+                    client_info=data.get("client_info"),
                 )
-            except: pass
+            except:
+                pass
 
-            await self.send_message_to_client(client_id, {
-                "type": "login_response",
-                "success": True,
-                "user_info": user_info
-            })
+            await self.send_message_to_client(
+                client_id,
+                {"type": "login_response", "success": True, "user_info": user_info},
+            )
 
             # 发送初始配置
             await self.send_config_to_client(client_id)
             self.logger.info(f"客户端 {client_id} 登录成功: {user_name}")
         else:
             # 登录失败
-            await self.send_message_to_client(client_id, {"type": "login_response", "success": False, "message": "用户名或密码错误"})
+            await self.send_message_to_client(
+                client_id,
+                {
+                    "type": "login_response",
+                    "success": False,
+                    "message": "用户名或密码错误",
+                },
+            )
             self.logger.warning(f"客户端 {client_id} 登录失败: {user_name}")
 
     async def handle_status_update(self, client_id: str, data: dict):
@@ -306,10 +362,14 @@ class MonitoringServer:
                 try:
                     info = self.client_info[client_id]
                     self.history_manager.update_client_status(
-                        client_id, getattr(info, "user_id", None), info.user_name,
-                        info.ip_address, status
+                        client_id,
+                        getattr(info, "user_id", None),
+                        info.user_name,
+                        info.ip_address,
+                        status,
                     )
-                except: pass
+                except:
+                    pass
 
             self.logger.debug(f"客户端 {client_id} 状态更新: {status}")
 
@@ -392,7 +452,9 @@ class MonitoringServer:
                     # 尝试寻找对应的监控规则以获取自定义提示音
                     monitor_texts = self.config.get("monitor", {}).get("texts", [])
                     for mt in monitor_texts:
-                        if mt.get("text") == match_event.matched_text and mt.get("alert_sound"):
+                        if mt.get("text") == match_event.matched_text and mt.get(
+                            "alert_sound"
+                        ):
                             sound_to_play = mt["alert_sound"]
                             break
 
@@ -414,10 +476,14 @@ class MonitoringServer:
                 try:
                     info = self.client_info[client_id]
                     self.history_manager.update_client_status(
-                        client_id, getattr(info, "user_id", None), info.user_name,
-                        info.ip_address, status
+                        client_id,
+                        getattr(info, "user_id", None),
+                        info.user_name,
+                        info.ip_address,
+                        status,
                     )
-                except: pass
+                except:
+                    pass
 
             self.logger.debug(f"客户端 {client_id} 状态更新: {status}")
 
@@ -435,13 +501,15 @@ class MonitoringServer:
 
         return len(to_disconnect)
 
-    async def send_control_command(self, client_id: str, command: str, params: dict = None):
+    async def send_control_command(
+        self, client_id: str, command: str, params: dict = None
+    ):
         """下发控制指令到客户端"""
         message = {
             "type": "control_command",
             "command": command,
             "params": params or {},
-            "timestamp": datetime.now().isoformat()
+            "timestamp": datetime.now().isoformat(),
         }
         return await self.send_message_to_client(client_id, message)
 

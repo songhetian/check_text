@@ -158,7 +158,7 @@ class DatabaseConfigManager:
                         is_enabled=text_config.get("enabled"),
                         priority=text_config.get("priority"),
                         description=text_config.get("description"),
-                        alert_sound=text_config.get("alert_sound")
+                        alert_sound=text_config.get("alert_sound"),
                     )
                 else:
                     # 添加新文字
@@ -168,7 +168,7 @@ class DatabaseConfigManager:
                         "config_update",
                         text_config.get("priority", 0),
                         text_config.get("description", ""),
-                        text_config.get("alert_sound")
+                        text_config.get("alert_sound"),
                     )
                     if new_id:
                         current_ids.add(new_id)
@@ -226,11 +226,19 @@ class DatabaseConfigManager:
         priority: int = 0,
         description: str = None,
         alert_sound: str = None,
+        created_by_user: str = None,  # 用户名，可选
     ) -> bool:
         """添加监控文字"""
         try:
+            # 如果提供了用户名，获取对应的用户ID，否则使用默认值
+            created_by_id = None
+            if created_by_user:
+                user_info = self.db_manager.get_user_by_name(created_by_user)
+                if user_info:
+                    created_by_id = user_info["user_id"]
+
             text_id = self.db_manager.add_monitor_text(
-                text, match_type, "manual_add", priority, description, alert_sound
+                text, match_type, created_by_id, priority, description, alert_sound
             )
             if text_id:
                 self.logger.info(f"添加监控文字成功: {text} ({match_type})")

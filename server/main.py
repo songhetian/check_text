@@ -11,7 +11,7 @@ from pathlib import Path
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
-from server.server_gui import ServerGUI
+from server.custom_ui.modern_server import ModernServerApp
 
 
 def setup_logging():
@@ -36,8 +36,8 @@ def main():
         # 设置日志
         setup_logging()
 
-        # 启动GUI
-        gui = ServerGUI()
+        # 启动现代化GUI
+        gui = ModernServerApp()
         gui.run()
 
     except Exception as e:

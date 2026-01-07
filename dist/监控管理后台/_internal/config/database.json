@@ -1,8 +1,0 @@
-{
-  "type": "mysql",
-  "host": "192.168.2.3",
-  "port": 3306,
-  "user": "tian",
-  "password": "root",
-  "database": "screen_monitor"
-}

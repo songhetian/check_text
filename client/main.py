@@ -10,18 +10,18 @@ from pathlib import Path
 project_root = Path(__file__).parent.parent
 sys.path.insert(0, str(project_root))
 
-from shared.logging_config import setup_logging
-from client.client_gui import ClientGUI
+from shared.logging_config import setup_basic_logging
+from client.custom_ui.modern_client import ModernClientApp
 
 
 def main():
     """主函数"""
     try:
         # 设置日志
-        setup_logging()
+        setup_basic_logging()
 
-        # 启动客户端GUI
-        gui = ClientGUI()
+        # 启动现代化客户端GUI
+        gui = ModernClientApp()
         gui.run()
 
     except KeyboardInterrupt:

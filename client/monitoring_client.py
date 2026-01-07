@@ -18,7 +18,7 @@ from .text_matcher import TextMatcher, Match
 from .screenshot_processor import ScreenshotProcessor
 from .server_discovery import ServerDiscovery
 from .websocket_client import WebSocketClient
-from .user_identity_manager import UserIdentityManager
+from .auth.secure_identity_manager import SecureIdentityManager
 
 
 class MonitoringClient:
@@ -38,7 +38,7 @@ class MonitoringClient:
         self.config_manager = ConfigManager()
 
         # 初始化用户身份管理器
-        self.identity_manager = UserIdentityManager(self.config_manager)
+        self.identity_manager = SecureIdentityManager(self.config_manager)
 
         # 设置或获取用户身份
         if user_name:
@@ -117,9 +117,17 @@ class MonitoringClient:
 
         # 发送登录请求
         password = self._password or "123456"  # 默认兜底
+        if not password or password == "123456":
+            # 如果没有设置密码或使用默认密码，尝试从用户输入获取
+            from tkinter import messagebox
+
+            messagebox.showwarning(
+                "警告", "当前使用默认密码登录，请在服务器端设置用户密码。"
+            )
+
         asyncio.run_coroutine_threadsafe(
             self.websocket_client.login(self.user_name, password),
-            self.websocket_client.loop
+            self.websocket_client.loop,
         )
 
         # 调用外部回调
@@ -247,7 +255,7 @@ class MonitoringClient:
                 if self.websocket_client.loop:
                     asyncio.run_coroutine_threadsafe(
                         self.websocket_client.request_sound_file(sound),
-                        self.websocket_client.loop
+                        self.websocket_client.loop,
                     )
                 else:
                     self.logger.warning("跳过同步: WebSocket 事件循环未运行")
@@ -391,7 +399,7 @@ class MonitoringClient:
             try:
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.send_status_update("monitoring"),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
             except Exception as e:
                 self.logger.error(f"发送启动监控状态失败: {e}")
@@ -420,7 +428,7 @@ class MonitoringClient:
             try:
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.send_status_update("connected"),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
             except Exception as e:
                 self.logger.error(f"发送停止监控状态失败: {e}")
