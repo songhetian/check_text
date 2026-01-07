@@ -59,10 +59,11 @@ class ClientInfo:
 
     client_id: str
     user_name: str
-    ip_address: str
-    connection_time: datetime
-    last_activity: datetime
-    status: str  # 'connected', 'monitoring', 'idle'
+    user_id: Optional[str] = None
+    ip_address: str = ""
+    connection_time: Optional[datetime] = None
+    last_activity: Optional[datetime] = None
+    status: str = "connecting"  # 'connecting', 'connected', 'monitoring', 'idle'
 
 
 @dataclass

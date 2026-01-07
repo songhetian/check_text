@@ -125,8 +125,6 @@ INSERT INTO departments (dept_id, dept_name, description)
 VALUES ('dept_001', '通用部门', '系统自动创建的默认部门')
 ON DUPLICATE KEY UPDATE dept_name=VALUES(dept_name);
 
--- 预置管理员账号 (密码: 123456)
--- Hash: 8e6c7c0b8f9e6d4c:dcef5c2f89a344fd167251d2d5a0a24492f0417329440621f62c51fb93908b3a
-INSERT INTO users (user_id, user_name, password_hash, role, display_name, dept_id)
-VALUES ('admin_01', 'admin', '8e6c7c0b8f9e6d4c:dcef5c2f89a344fd167251d2d5a0a24492f0417329440621f62c51fb93908b3a', 'admin', '超级管理员', 'dept_001')
-ON DUPLICATE KEY UPDATE password_hash='8e6c7c0b8f9e6d4c:dcef5c2f89a344fd167251d2d5a0a24492f0417329440621f62c51fb93908b3a', role='admin';
+-- 预置默认管理员账号 (首次运行时自动创建)
+-- 用户需要在首次登录时设置管理员密码
+-- 默认情况下，数据库中没有预设用户，需要管理员手动创建

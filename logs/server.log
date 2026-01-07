@@ -2041,3 +2041,246 @@ KeyError: 'text'
 2026-01-06 13:59:46 - server - INFO - 正在停止服务器...
 2026-01-06 13:59:46 - server.websocket_server - INFO - 监控服务器已停止
 2026-01-06 13:59:46 - server - INFO - 服务器已停止
+2026-01-06 14:32:29 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:32:29 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:32:29 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:32:29 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:32:29 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:32:29 - server - ERROR - 添加监控文字失败: 服务端测试关键词
+2026-01-06 14:49:58 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:49:58 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:49:58 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:49:58 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:49:58 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:50:39 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:50:39 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:50:40 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:50:40 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:50:40 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:50:40 - server - ERROR - 添加监控文字失败: 测试关键词
+2026-01-06 14:53:28 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:53:29 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:53:29 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:53:29 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:53:29 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:53:29 - server - ERROR - 添加监控文字失败: 测试关键词2
+2026-01-06 14:56:03 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:56:03 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:56:03 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:56:03 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:56:03 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:56:03 - server - WARNING - 事件循环未运行或不可用，尝试直接创建任务
+2026-01-06 14:56:03 - server - ERROR - 无法在当前线程创建异步任务，且后台循环未就绪
+2026-01-06 14:56:03 - server - INFO - 添加监控文字成功: 测试关键词3 (contains)
+2026-01-06 14:57:53 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:57:53 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:57:53 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:57:53 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:57:53 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:58:05 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 14:58:05 - server - INFO - 正在初始化音频通知器...
+2026-01-06 14:58:05 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 14:58:05 - server - INFO - 正在初始化监控服务器...
+2026-01-06 14:58:05 - server - INFO - ServerApplication 初始化完成
+2026-01-06 14:58:05 - server - WARNING - 事件循环未运行或不可用，尝试直接创建任务
+2026-01-06 14:58:05 - server - ERROR - 无法在当前线程创建异步任务，且后台循环未就绪
+2026-01-06 14:58:05 - server - INFO - 添加监控文字成功: 新测试关键词 (exact)
+2026-01-06 15:03:40 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 15:03:40 - server - INFO - 正在初始化音频通知器...
+2026-01-06 15:03:40 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 15:03:40 - server - INFO - 正在初始化监控服务器...
+2026-01-06 15:03:40 - server - INFO - ServerApplication 初始化完成
+2026-01-06 15:03:40 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 15:03:42 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 15:03:43 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 15:04:06 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 15:04:06 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 15:04:06 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 15:04:06 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 15:04:06 - server - INFO - 服务器启动完成
+2026-01-06 15:04:10 - server.websocket_server - INFO - 新客户端连接: 79140adc-404f-4974-ab1f-3d174d839e70 (127.0.0.1)
+2026-01-06 15:04:10 - server.websocket_server - INFO - 收到客户端登录请求: client_id=79140adc-404f-4974-ab1f-3d174d839e70, user=tian
+2026-01-06 15:04:10 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 15:04:10 - server.websocket_server - WARNING - 客户端 79140adc-404f-4974-ab1f-3d174d839e70 登录失败: tian
+2026-01-06 15:04:20 - server.websocket_server - INFO - 客户端已清理: 79140adc-404f-4974-ab1f-3d174d839e70
+2026-01-06 15:04:29 - server - INFO - 正在停止服务器...
+2026-01-06 15:04:29 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 15:04:29 - server - INFO - 服务器已停止
+2026-01-06 15:04:58 - server - INFO - 添加监控文字成功: 你好 (exact)
+2026-01-06 15:04:58 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:05 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:09 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:12 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:15 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:17 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 15:05:21 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 15:05:21 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 15:05:21 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 15:05:21 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 15:05:21 - server - INFO - 服务器启动完成
+2026-01-06 15:05:27 - server.websocket_server - INFO - 新客户端连接: a94fad75-ff9b-4497-a270-e4f3ec5adadc (127.0.0.1)
+2026-01-06 15:05:27 - server.websocket_server - INFO - 收到客户端登录请求: client_id=a94fad75-ff9b-4497-a270-e4f3ec5adadc, user=tian
+2026-01-06 15:05:27 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 15:05:27 - server.websocket_server - WARNING - 客户端 a94fad75-ff9b-4497-a270-e4f3ec5adadc 登录失败: tian
+2026-01-06 15:05:34 - server.websocket_server - INFO - 客户端已清理: a94fad75-ff9b-4497-a270-e4f3ec5adadc
+2026-01-06 15:05:34 - server.websocket_server - INFO - 新客户端连接: 58832de3-27a6-4c2d-9fb7-56b31f7bfaeb (127.0.0.1)
+2026-01-06 15:05:34 - server.websocket_server - INFO - 收到客户端登录请求: client_id=58832de3-27a6-4c2d-9fb7-56b31f7bfaeb, user=tian
+2026-01-06 15:05:34 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 15:05:34 - server.websocket_server - WARNING - 客户端 58832de3-27a6-4c2d-9fb7-56b31f7bfaeb 登录失败: tian
+2026-01-06 15:06:24 - server.websocket_server - INFO - 客户端断开连接: 58832de3-27a6-4c2d-9fb7-56b31f7bfaeb
+2026-01-06 15:06:24 - server.websocket_server - INFO - 客户端已清理: 58832de3-27a6-4c2d-9fb7-56b31f7bfaeb
+2026-01-06 15:06:37 - server - INFO - 正在停止服务器...
+2026-01-06 15:06:37 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 15:06:37 - server - INFO - 服务器已停止
+2026-01-06 15:36:40 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 15:36:41 - server - INFO - 正在初始化音频通知器...
+2026-01-06 15:36:41 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 15:36:41 - server - INFO - 正在初始化监控服务器...
+2026-01-06 15:36:41 - server - INFO - ServerApplication 初始化完成
+2026-01-06 15:36:41 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 15:36:42 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 15:36:43 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 15:38:27 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 15:38:27 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 15:38:27 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 15:38:27 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 15:38:27 - server - INFO - 服务器启动完成
+2026-01-06 15:38:28 - server.websocket_server - INFO - 新客户端连接: a187d488-632f-4f7a-830d-16c734e47d29 (127.0.0.1)
+2026-01-06 15:38:28 - server.websocket_server - INFO - 收到客户端登录请求: client_id=a187d488-632f-4f7a-830d-16c734e47d29, user=tian
+2026-01-06 15:38:28 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 15:38:28 - server.websocket_server - WARNING - 客户端 a187d488-632f-4f7a-830d-16c734e47d29 登录失败: tian
+2026-01-06 15:44:49 - server.websocket_server - INFO - 客户端已清理: a187d488-632f-4f7a-830d-16c734e47d29
+2026-01-06 15:49:50 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 15:49:51 - server - INFO - 正在初始化音频通知器...
+2026-01-06 15:49:51 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 15:49:51 - server - INFO - 正在初始化监控服务器...
+2026-01-06 15:49:51 - server - INFO - ServerApplication 初始化完成
+2026-01-06 15:49:51 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 15:49:52 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 15:49:53 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 15:50:00 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 15:50:00 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 15:50:00 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 15:50:00 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 15:50:00 - server - INFO - 服务器启动完成
+2026-01-06 15:50:02 - server.websocket_server - INFO - 新客户端连接: 1a015d50-04fd-4069-9248-aafc18d0a3d4 (127.0.0.1)
+2026-01-06 15:50:02 - server.websocket_server - INFO - 收到客户端登录请求: client_id=1a015d50-04fd-4069-9248-aafc18d0a3d4, user=tian
+2026-01-06 15:50:02 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 15:50:02 - server.websocket_server - WARNING - 客户端 1a015d50-04fd-4069-9248-aafc18d0a3d4 登录失败: tian
+2026-01-06 16:01:58 - server - INFO - 正在停止服务器...
+2026-01-06 16:01:58 - server.websocket_server - INFO - 客户端已清理: 1a015d50-04fd-4069-9248-aafc18d0a3d4
+2026-01-06 16:01:58 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 16:01:58 - server - INFO - 服务器已停止
+2026-01-06 16:02:06 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:02:06 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:02:06 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:02:06 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:02:06 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:02:06 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:02:08 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:02:08 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:02:11 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 16:02:11 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 16:02:11 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 16:02:11 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 16:02:11 - server - INFO - 服务器启动完成
+2026-01-06 16:02:38 - server.websocket_server - INFO - 新客户端连接: 35a2ce73-b08e-4baf-b245-4265bcc06d4f (127.0.0.1)
+2026-01-06 16:02:38 - server.websocket_server - INFO - 收到客户端登录请求: client_id=35a2ce73-b08e-4baf-b245-4265bcc06d4f, user=tian
+2026-01-06 16:02:38 - server.websocket_server - WARNING - 用户验证失败: user=tian
+2026-01-06 16:02:38 - server.websocket_server - WARNING - 客户端 35a2ce73-b08e-4baf-b245-4265bcc06d4f 登录失败: tian
+2026-01-06 16:07:10 - server.websocket_server - INFO - 客户端已清理: 35a2ce73-b08e-4baf-b245-4265bcc06d4f
+2026-01-06 16:07:13 - server - INFO - 正在停止服务器...
+2026-01-06 16:07:13 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 16:07:13 - server - INFO - 服务器已停止
+2026-01-06 16:07:28 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:07:28 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:07:28 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:07:28 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:07:28 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:07:28 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:07:29 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:07:30 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:07:33 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 16:07:33 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 16:07:33 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 16:07:33 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 16:07:33 - server - INFO - 服务器启动完成
+2026-01-06 16:07:51 - server.websocket_server - INFO - 新客户端连接: 8d2b8216-cc69-4015-8b2b-241e56e2064d (127.0.0.1)
+2026-01-06 16:07:51 - server.websocket_server - INFO - 收到客户端登录请求: client_id=8d2b8216-cc69-4015-8b2b-241e56e2064d, user=tian
+2026-01-06 16:07:51 - server.websocket_server - INFO - 客户端登录成功: client_id=8d2b8216-cc69-4015-8b2b-241e56e2064d, user_name=tian, role=user
+2026-01-06 16:07:51 - server.gui - INFO - 收到客户端状态更新: client_id=8d2b8216-cc69-4015-8b2b-241e56e2064d, status=connected
+2026-01-06 16:07:51 - server.websocket_server - INFO - 客户端 8d2b8216-cc69-4015-8b2b-241e56e2064d 登录成功: tian
+2026-01-06 16:18:56 - server.websocket_server - INFO - 客户端已清理: 8d2b8216-cc69-4015-8b2b-241e56e2064d
+2026-01-06 16:19:00 - server - INFO - 正在停止服务器...
+2026-01-06 16:19:00 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 16:19:00 - server - INFO - 服务器已停止
+2026-01-06 16:19:06 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:19:06 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:19:06 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:19:06 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:19:06 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:19:06 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:19:07 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:19:08 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:21:13 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 16:21:13 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 16:21:13 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 16:21:13 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 16:21:13 - server - INFO - 服务器启动完成
+2026-01-06 16:21:16 - server.websocket_server - INFO - 新客户端连接: ca8b1e28-3235-4877-bd0e-5a067e8c010e (127.0.0.1)
+2026-01-06 16:21:16 - server.websocket_server - INFO - 收到客户端登录请求: client_id=ca8b1e28-3235-4877-bd0e-5a067e8c010e, user=tian1
+2026-01-06 16:21:16 - server.websocket_server - WARNING - 用户验证失败: user=tian1
+2026-01-06 16:21:16 - server.websocket_server - WARNING - 客户端 ca8b1e28-3235-4877-bd0e-5a067e8c010e 登录失败: tian1
+2026-01-06 16:24:56 - server.websocket_server - INFO - 客户端已清理: ca8b1e28-3235-4877-bd0e-5a067e8c010e
+2026-01-06 16:32:06 - server - INFO - 正在停止服务器...
+2026-01-06 16:32:06 - server.websocket_server - INFO - 监控服务器已停止
+2026-01-06 16:32:06 - server - INFO - 服务器已停止
+2026-01-06 16:34:48 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:34:48 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:34:49 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:34:49 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:34:49 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:34:49 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:34:50 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:34:51 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:40:26 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:40:26 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:40:26 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:40:26 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:40:26 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:40:26 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:40:28 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:40:28 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:40:36 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:40:44 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:40:54 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:41:02 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:41:08 - server.audio_notifier - INFO - 测试音频播放: server/assets/sounds\sound_18de26f9c93d4eb4aef8bdabd623dfd6.mp3
+2026-01-06 16:41:09 - server.audio_notifier - INFO - 测试音频播放: server/assets/sounds\sound_18de26f9c93d4eb4aef8bdabd623dfd6.mp3
+2026-01-06 16:41:09 - server.audio_notifier - INFO - 测试音频播放: server/assets/sounds\sound_18de26f9c93d4eb4aef8bdabd623dfd6.mp3
+2026-01-06 16:44:57 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 16:44:58 - server - INFO - 正在初始化音频通知器...
+2026-01-06 16:44:58 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 16:44:58 - server - INFO - 正在初始化监控服务器...
+2026-01-06 16:44:58 - server - INFO - ServerApplication 初始化完成
+2026-01-06 16:44:58 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 16:44:59 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 16:45:00 - server.gui - INFO - 登录成功，进入主界面
+2026-01-06 16:45:06 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:45:14 - server.websocket_server - INFO - 配置已广播到所有客户端
+2026-01-06 16:45:42 - server - INFO - 正在启动屏幕监控服务器...
+2026-01-06 16:45:42 - server.websocket_server - INFO - 监控服务器启动成功 - 地址: 0.0.0.0:8765
+2026-01-06 16:45:42 - server.websocket_server - INFO - 本机IP地址: 192.168.2.3
+2026-01-06 16:45:42 - server.websocket_server - INFO - 最大客户端连接数: 50
+2026-01-06 16:45:42 - server - INFO - 服务器启动完成
+2026-01-06 16:45:45 - server.websocket_server - INFO - 新客户端连接: dfdda3fb-2461-4ec3-b1af-575b1097a289 (127.0.0.1)
+2026-01-06 16:45:45 - server.websocket_server - INFO - 收到客户端登录请求: client_id=dfdda3fb-2461-4ec3-b1af-575b1097a289, user=tian1
+2026-01-06 16:45:45 - server.websocket_server - WARNING - 用户验证失败: user=tian1
+2026-01-06 17:00:31 - server - INFO - 日志系统初始化完成，日志文件: D:\code\python\tools\jiankong01\logs\server.log
+2026-01-06 17:00:31 - server - INFO - 正在初始化音频通知器...
+2026-01-06 17:00:31 - server.audio_notifier - INFO - 音频系统: pygame
+2026-01-06 17:00:31 - server - INFO - 正在初始化监控服务器...
+2026-01-06 17:00:31 - server - INFO - ServerApplication 初始化完成
+2026-01-06 17:00:31 - server.gui - INFO - 创建 GUI 界面...
+2026-01-06 17:00:36 - server.gui - INFO - 管理员登录成功: admin (admin)
+2026-01-06 17:00:37 - server.gui - INFO - 登录成功，进入主界面

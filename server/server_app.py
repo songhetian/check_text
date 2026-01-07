@@ -187,8 +187,10 @@ class ServerApplication:
                 {
                     "client_id": client.client_id,
                     "user_name": client.user_name,
+                    "user_id": client.user_id,
                     "ip_address": client.ip_address,
-                    "connection_time": client.connection_time.isoformat(),
+                    "connection_time": client.connection_time.isoformat() if client.connection_time else "",
+                    "last_activity": client.last_activity.isoformat() if client.last_activity else "",
                     "status": client.status,
                 }
                 for client in self.monitoring_server.get_connected_clients()
@@ -224,41 +226,25 @@ class ServerApplication:
             self.logger.error(f"更新配置失败: {e}")
             return False
 
-    def add_monitor_text(self, text: str, match_type: str = "contains", alert_sound: str = None) -> bool:
+    def add_monitor_text(self, text: str, match_type: str = "contains", alert_sound: Optional[str] = None) -> bool:
         """添加监控文字"""
         try:
-            monitor_texts = self.config.get("monitor", {}).get("texts", [])
-
-            # 检查是否已存在
-            for existing_text in monitor_texts:
-                if (
-                    existing_text.get("text") == text
-                    and existing_text.get("match_type") == match_type
-                ):
-                    self.logger.warning(f"监控文字已存在: {text}")
-                    return False
-
-            # 添加新的监控文字
-            new_text = {
-                "id": f"text_{len(monitor_texts) + 1}",
-                "text": text,
-                "match_type": match_type,
-                "enabled": True,
-                "alert_sound": alert_sound,
-            }
-
-            monitor_texts.append(new_text)
-
-            # 更新配置
-            if "monitor" not in self.config:
-                self.config["monitor"] = {}
-            self.config["monitor"]["texts"] = monitor_texts
-
-            # 异步更新配置 (线程安全)
-            self._run_async(self.update_config(self.config))
-
-            self.logger.info(f"添加监控文字: {text} ({match_type})")
-            return True
+            # 直接通过数据库管理器添加，避免配置更新过程中的清空问题
+            # 使用None作为created_by，避免外键约束问题
+            created_by = None  # 数据库会设为NULL
+            
+            text_id = self.db_manager.add_monitor_text(text, match_type, created_by, 0, None, alert_sound)
+            
+            if text_id:
+                # 重新加载配置以同步内存
+                self.config = self.config_manager.load_config()
+                # 广播配置更新 (线程安全)
+                self._run_async(self.monitoring_server.broadcast_config(self.config))
+                self.logger.info(f"添加监控文字成功: {text} ({match_type})")
+                return True
+            else:
+                self.logger.error(f"添加监控文字失败: {text}")
+                return False
 
         except Exception as e:
             self.logger.error(f"添加监控文字失败: {e}")
@@ -268,6 +254,21 @@ class ServerApplication:
         """删除监控文字"""
         try:
             success = self.db_manager.remove_monitor_text(text_id)
+            if success:
+                # 重新加载配置以同步内存
+                self.config = self.config_manager.load_config()
+                # 广播更新 (线程安全)
+                self._run_async(self.monitoring_server.broadcast_config(self.config))
+                return True
+            return False
+        except Exception as e:
+            self.logger.error(f"更新监控文字失败: {e}")
+            return False
+
+    def update_monitor_text(self, text_id: str, **kwargs) -> bool:
+        """更新监控文字"""
+        try:
+            success = self.db_manager.update_monitor_text(text_id, **kwargs)
             if success:
                 # 重新加载配置以同步内存
                 self.config = self.config_manager.load_config()

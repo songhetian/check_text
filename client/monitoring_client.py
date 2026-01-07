@@ -65,11 +65,12 @@ class MonitoringClient:
             monitor_texts=[],
             scan_interval=3,
             scan_region=None,
-            match_modes=["contains", "exact", "regex"]
+            match_modes=["contains", "exact", "regex"],
         )
         self.is_monitoring = False
         self._monitoring_thread: Optional[threading.Thread] = None
         self._stop_event = threading.Event()
+        self._login_failed = False  # 标记登录是否失败
 
         # 网络状态
         self.auto_discover_enabled = True
@@ -85,6 +86,7 @@ class MonitoringClient:
         self.on_connected: Optional[Callable[[], None]] = None
         self.on_disconnected: Optional[Callable[[], None]] = None
         self.on_config_updated: Optional[Callable[[MonitorConfig], None]] = None
+        self.on_login_failed: Optional[Callable[[str], None]] = None
 
         self.logger = logging.getLogger(__name__)
 
@@ -142,10 +144,13 @@ class MonitoringClient:
             self.server_discovery.stop_continuous_discovery()
 
         # 发送登录请求
-        password = self._password or "123456"  # 默认兜底
+        # 优先使用已保存的密码，如果不存在则从 identity_manager 获取
+        password = self._password
+        if not password:
+            password = self.identity_manager.get_password()
         asyncio.run_coroutine_threadsafe(
             self.websocket_client.login(self.user_name, password),
-            self.websocket_client.loop
+            self.websocket_client.loop,
         )
 
         # 调用外部回调
@@ -179,8 +184,21 @@ class MonitoringClient:
         else:
             self.logger.error(f"登录失败: {message}")
             self.connected_to_server = False
+            self._login_failed = True  # 标记登录失败
             # 如果登录失败，断开连接以触发重连或重新发现
             self.disconnect_from_server()
+            # 通知外部回调
+            if self.on_login_failed:
+                try:
+                    self.on_login_failed(message)
+                except Exception as e:
+                    self.logger.error(f"登录失败回调失败: {e}")
+            # 通知断开连接回调
+            if self.on_disconnected:
+                try:
+                    self.on_disconnected()
+                except Exception as e:
+                    self.logger.error(f"断开连接回调失败: {e}")
 
     def _on_control_received(self, command: str, params: Dict[str, Any]) -> None:
         """控制指令接收回调"""
@@ -273,7 +291,7 @@ class MonitoringClient:
                 if self.websocket_client.loop:
                     asyncio.run_coroutine_threadsafe(
                         self.websocket_client.request_sound_file(sound),
-                        self.websocket_client.loop
+                        self.websocket_client.loop,
                     )
                 else:
                     self.logger.warning("跳过同步: WebSocket 事件循环未运行")
@@ -333,10 +351,13 @@ class MonitoringClient:
                 self.websocket_client.start()
 
             # 连接到服务器 (这是异步操作，需要提交到事件循环)
-            if self.websocket_client.loop and not self.websocket_client.loop.is_closed():
+            if (
+                self.websocket_client.loop
+                and not self.websocket_client.loop.is_closed()
+            ):
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.connect_to_server(server_url),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
             else:
                 self.logger.error("WebSocket 事件循环未运行，无法连接")
@@ -352,13 +373,17 @@ class MonitoringClient:
     def disconnect_from_server(self) -> None:
         """断开服务器连接"""
         # 尝试发送断开状态
-        if self.connected_to_server and self.websocket_client.loop and not self.websocket_client.loop.is_closed():
-             try:
+        if (
+            self.connected_to_server
+            and self.websocket_client.loop
+            and not self.websocket_client.loop.is_closed()
+        ):
+            try:
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.send_status_update("disconnected"),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
-             except Exception:
+            except Exception:
                 pass
 
         self.websocket_client.stop()
@@ -396,6 +421,15 @@ class MonitoringClient:
         # 更新文字匹配器
         self.text_matcher.update_patterns(config.monitor_texts)
 
+        # 记录加载的关键词
+        if config.monitor_texts:
+            self.logger.info(f"已加载 {len(config.monitor_texts)} 个监控关键词:")
+            for text in config.monitor_texts:
+                status = "启用" if text.enabled else "禁用"
+                self.logger.info(f"  - '{text.text}' ({text.match_type}, {status})")
+        else:
+            self.logger.warning("未加载任何监控关键词！监控将无法工作。")
+
         # 更新屏幕捕获区域
         if config.scan_region:
             self.screen_capture.set_capture_region(
@@ -422,6 +456,15 @@ class MonitoringClient:
             self.logger.warning("监控已在运行中")
             return False
 
+        # 检查是否有残留的监控线程
+        if self._monitoring_thread and self._monitoring_thread.is_alive():
+            self.logger.warning("检测到残留的监控线程，先停止")
+            self.is_monitoring = False
+            self._stop_event.set()
+            # 等待线程结束
+            if self._monitoring_thread.is_alive():
+                self._monitoring_thread.join(timeout=2.0)
+
         if not self.config:
             self.logger.error("未设置监控配置")
             return False
@@ -434,7 +477,7 @@ class MonitoringClient:
             try:
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.send_status_update("monitoring"),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
             except Exception as e:
                 self.logger.error(f"发送启动监控状态失败: {e}")
@@ -453,8 +496,10 @@ class MonitoringClient:
     def stop_monitoring(self) -> None:
         """停止监控"""
         if not self.is_monitoring:
+            self.logger.debug("监控未运行，无需停止")
             return
 
+        self.logger.info("开始停止监控...")
         self.is_monitoring = False
         self._stop_event.set()
 
@@ -463,15 +508,28 @@ class MonitoringClient:
             try:
                 asyncio.run_coroutine_threadsafe(
                     self.websocket_client.send_status_update("connected"),
-                    self.websocket_client.loop
+                    self.websocket_client.loop,
                 )
             except Exception as e:
                 self.logger.error(f"发送停止监控状态失败: {e}")
 
-        # 等待监控线程结束 (由于是 daemon 线程，不需要阻塞 GUI 等待)
+        # 等待监控线程结束，确保线程完全停止
         if self._monitoring_thread and self._monitoring_thread.is_alive():
-            # self._monitoring_thread.join(timeout=5.0)
-            pass
+            try:
+                self._monitoring_thread.join(timeout=3.0)  # 等待最多3秒
+                if self._monitoring_thread.is_alive():
+                    self.logger.warning(
+                        "监控线程未能在超时时间内停止，可能需要强制清理"
+                    )
+                else:
+                    self.logger.info("监控线程已正常停止")
+            except Exception as e:
+                self.logger.error(f"等待监控线程停止时出错: {e}")
+
+        # 只有在确认线程已停止后才清理引用
+        if self._monitoring_thread and not self._monitoring_thread.is_alive():
+            self._monitoring_thread = None
+            self.logger.debug("线程引用已清理")
 
         self.logger.info("监控已停止")
 
@@ -536,6 +594,12 @@ class MonitoringClient:
             matches = []
             try:
                 matches = self.text_matcher.find_matches(combined_text)
+                self.logger.info(f"匹配检查完成: 找到 {len(matches)} 个匹配")
+                if matches:
+                    for match in matches:
+                        self.logger.info(
+                            f"  匹配内容: '{match.matched_content}', 关键词: '{match.monitor_text.text}'"
+                        )
             except Exception as e:
                 self.logger.error(f"文字匹配失败: {e}")
                 return
@@ -720,6 +784,20 @@ class MonitoringClient:
         # 停止网络组件
         self.stop_server_discovery()
         self.disconnect_from_server()
+
+        # 强制关闭WebSocket事件循环
+        try:
+            if (
+                self.websocket_client.loop
+                and not self.websocket_client.loop.is_closed()
+            ):
+                # 停止事件循环
+                self.websocket_client.loop.call_soon_threadsafe(
+                    self.websocket_client.loop.stop
+                )
+                self.logger.info("事件循环已停止")
+        except Exception as e:
+            self.logger.error(f"停止事件循环失败: {e}")
 
         self.logger.info("监控客户端已关闭")
 

@@ -996,19 +996,45 @@ class ServerGUI:
         except Exception as e:
             self.logger.error(f"更新GUI失败: {e}")
 
-    def on_match_event(
-        self, event_type: str, user_name: str, matched_text: str, screenshot_data: bytes
-    ):
-        """处理匹配事件回调"""
-        if event_type == "match_event":
-            # 在主线程中更新GUI
-            self.root.after(
-                0,
-                self.show_match_notification,
-                user_name,
-                matched_text,
-                screenshot_data,
-            )
+    def on_match_event(self, *args, **kwargs):
+        """处理服务器事件回调（支持多种事件类型）"""
+        try:
+            # 解析事件类型
+            if len(args) > 0:
+                event_type = args[0]
+            else:
+                event_type = kwargs.get("event_type")
+
+            if event_type == "match_event":
+                # 处理匹配事件
+                user_name = args[1] if len(args) > 1 else kwargs.get("user_name")
+                matched_text = args[2] if len(args) > 2 else kwargs.get("matched_text")
+                screenshot_data = args[3] if len(args) > 3 else kwargs.get("screenshot_data")
+                
+                # 在主线程中更新GUI
+                self.root.after(
+                    0,
+                    self.show_match_notification,
+                    user_name,
+                    matched_text,
+                    screenshot_data,
+                )
+            
+            elif event_type == "client_status_update":
+                # 处理客户端状态更新事件（如登录成功）
+                client_id = args[1] if len(args) > 1 else kwargs.get("client_id")
+                status = args[2] if len(args) > 2 else kwargs.get("status")
+                
+                self.logger.info(f"收到客户端状态更新: client_id={client_id}, status={status}")
+                
+                # 在主线程中刷新客户端列表
+                self.root.after(0, self.refresh_clients)
+            
+            else:
+                self.logger.warning(f"未知事件类型: {event_type}")
+        
+        except Exception as e:
+            self.logger.error(f"处理事件回调失败: {e}")
 
     def start_server(self):
         """启动服务器"""
@@ -1100,22 +1126,26 @@ class ServerGUI:
             role = current_admin.get("role", "admin")
             allowed_depts = current_admin.get("allowed_depts", [])
 
+            # 超级管理员可以看到所有客户端
             if role == "dept_admin" and allowed_depts:
                 filtered_clients = []
                 for client in clients:
                     user_name = client.get("user_name")
+                    
+                    # 未登录的客户端部门管理员看不到（因为无法确定部门）
                     if not user_name or user_name == "待登录":
-                        filtered_clients.append(client) # 未登录的客户端暂时显示？或者隐藏？建议显示以便监控
-                        # 或者: 如果是部门管理员，可能只能看到自己部门的用户。未登录的算谁的？
-                        # 安全起见，未登录的可能不显示，或者显示。
-                        # 暂时策略：只显示已登录且属于该部门的用户。未登录的... 如果是公共机房？
-                        # 假设未登录的无法确定部门，dept_admin 看不到。
                         continue
-
-                    # 获取用户部门ID (调用 db_manager)
-                    user_dept_id = self.app.db_manager.get_user_dept_id(user_name)
+                    
+                    # 获取用户部门ID
+                    try:
+                        user_dept_id = self.app.db_manager.get_user_dept_id(user_name)
+                    except:
+                        continue
+                    
+                    # 只显示属于该管理员权限范围内的用户
                     if user_dept_id in allowed_depts:
                         filtered_clients.append(client)
+                        
                 clients = filtered_clients
             # ----------------
 
@@ -2822,7 +2852,7 @@ class RuleAddEditDialog:
         self.dialog = tk.Toplevel(parent)
         self.dialog.title("编辑监控规则" if rule_data else "新增监控规则")
 
-        width, height = 480, 420
+        width, height = 480, 500
         self.dialog.geometry(f"{width}x{height}")
         self.dialog.resizable(False, False)
         self.dialog.transient(parent)
@@ -2910,8 +2940,25 @@ class RuleAddEditDialog:
         else:
             self.sound_var.set("默认")
 
+        # 启用状态
+        enable_y = match_y + spacing + 10
+        self.enabled_var = tk.BooleanVar(value=self.rule_data.get("enabled", True) if self.rule_data else True)
+        self.enabled_check = tk.Checkbutton(
+            self.main_canvas,
+            text="启用此规则",
+            variable=self.enabled_var,
+            bg="#f8f9fa",
+            font=("Microsoft YaHei", 9),
+            fg="#333",
+            selectcolor="#f8f9fa",
+            activebackground="#f8f9fa",
+            activeforeground="#333",
+            highlightthickness=0
+        )
+        self.main_canvas.create_window(65, enable_y + 15, window=self.enabled_check, anchor=tk.W)
+
         # 确定按钮
-        btn_y = 310
+        btn_y = enable_y + spacing + 10
         confirm_btn_canvas = tk.Canvas(self.main_canvas, width=260, height=40, bg="white", highlightthickness=0, cursor="hand2")
         self.main_canvas.create_window(240, btn_y + 20, window=confirm_btn_canvas)
 
@@ -2933,6 +2980,7 @@ class RuleAddEditDialog:
         match_type_cn = self.match_var.get()
         match_type = self.gui.match_types.get(match_type_cn, "contains")
         sound_name = self.sound_var.get()
+        is_enabled = self.enabled_var.get()
 
         alert_sound = None
         if sound_name != "默认":
@@ -2944,7 +2992,7 @@ class RuleAddEditDialog:
 
         if self.rule_data:
             # 编辑模式
-            if self.app.update_monitor_text(self.rule_data["id"], text_content=text, match_type=match_type, alert_sound=alert_sound):
+            if self.app.update_monitor_text(self.rule_data["id"], text_content=text, match_type=match_type, alert_sound=alert_sound, is_enabled=is_enabled):
                 messagebox.showinfo("成功", "监控规则已更新", parent=self.dialog)
                 self.success = True
                 self.dialog.destroy()

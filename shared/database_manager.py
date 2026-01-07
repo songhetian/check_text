@@ -26,7 +26,7 @@ except ImportError:
 class DatabaseManager:
     """统一数据库管理器 (MySQL)"""
 
-    def __init__(self, db_config: dict = None):
+    def __init__(self, db_config: Optional[dict] = None):
         """
         初始化数据库管理器
         """
@@ -236,6 +236,32 @@ class DatabaseManager:
         finally:
             cwd.close()
             conn.close()
+
+    def get_user_by_id(self, user_id: str) -> Optional[dict]:
+        """根据用户ID获取用户信息"""
+        try:
+            with self._get_connection() as conn:
+                cursor = conn.cursor()
+                cursor.execute(
+                    """SELECT user_id, user_name, role, display_name, is_active, dept_id, allowed_depts 
+                       FROM users WHERE user_id = %s""",
+                    (user_id,)
+                )
+                result = cursor.fetchone()
+                if result:
+                    return {
+                        "user_id": result[0],
+                        "user_name": result[1],
+                        "role": result[2],
+                        "display_name": result[3],
+                        "is_active": bool(result[4]),
+                        "dept_id": result[5],
+                        "allowed_depts": json.loads(result[6]) if result[6] else []
+                    }
+                return None
+        except Exception as e:
+            self.logger.error(f"根据ID获取用户失败: {e}")
+            return None
 
 
     def update_user(self, user_id: str, **kwargs) -> bool:
@@ -584,7 +610,7 @@ class DatabaseManager:
 
     # ==================== 监控文字管理 ====================
 
-    def add_monitor_text(self, text_content: str, match_type: str = "contains", created_by: str = None, priority: int = 0, description: str = None, alert_sound: str = None) -> Optional[str]:
+    def add_monitor_text(self, text_content: str, match_type: str = "contains", created_by: Optional[str] = None, priority: int = 0, description: Optional[str] = None, alert_sound: Optional[str] = None) -> Optional[str]:
         """添加监控规则"""
         try:
             text_id = generate_id()
@@ -615,6 +641,7 @@ class DatabaseManager:
                 for r in cursor.fetchall():
                     texts.append({
                         "text_id": r[0],
+                        "text": r[1],  # 使用"text"字段名以保持兼容性
                         "text_content": r[1],
                         "match_type": r[2],
                         "is_enabled": bool(r[3]),

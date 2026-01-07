@@ -174,10 +174,17 @@ class DatabaseConfigManager:
                     if new_id:
                         current_ids.add(new_id)
 
-            # 删除不再存在的监控文字
-            for text_id in existing_texts:
-                if text_id not in current_ids:
-                    self.db_manager.remove_monitor_text(text_id)
+            # 谨慎删除：只有当传入的列表明确包含现有ID时，才删除不再存在的文字
+            # 这可以防止在添加新文字时意外清空整个列表
+            has_existing_ids = any(
+                text_config.get("id") and text_config.get("id") in existing_texts
+                for text_config in monitor_texts
+            )
+            
+            if has_existing_ids:
+                for text_id in existing_texts:
+                    if text_id not in current_ids:
+                        self.db_manager.remove_monitor_text(text_id)
 
         except Exception as e:
             self.logger.error(f"更新监控文字失败: {e}")
